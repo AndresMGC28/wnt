@@ -1,47 +1,599 @@
-@mixin nav{
-    @media (min-width: $media-uno){
-        @content        
-    } 
+@mixin escritorio {
+  @media (min-width: $media-uno) {
+    @content;
+  }
 }
 
-header{
-    
+@mixin movil {
+  @media (max-width: ($media-uno - 1px)) {
+    @content;
+  }
+}
+
+.encabezado {
+  position: sticky;
+  top: 0;
+  z-index: 1100;
+  width: 100%;
+
+  // Línea decorativa inferior del encabezado
+  &::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 1px;
+
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba($colorseis, 0.4),
+      transparent
+    );
+  }
+
+  // Barra de navegación
+  .navbar {
+    min-height: 72px;
+    padding: 0.6rem 1rem;
+
+    background: $color-cristal;
+    border-bottom: 1px solid $color-borde;
+
+    box-shadow: 0 12px 35px $color-sombra;
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    @include escritorio {
+      padding: 0.65rem 3rem;
+    }
+  }
+
+  // Contenedor principal
+  &__contenedor {
     width: 100%;
-    div{
-        width: 100%;
-        
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0;
+  }
+
+  // Marca y logotipo
+  &__marca {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.7rem;
+
+    color: $color-texto;
+    text-decoration: none;
+
+    &:hover {
+      color: $color-activo;
+
+      .encabezado__logo {
+        transform: rotate(-4deg) scale(1.05);
+        border-color: rgba($colorseis, 0.55);
+
+        box-shadow:
+          0 0 0 4px rgba($colorseis, 0.06),
+          0 8px 22px rgba($fondo2, 0.55);
+      }
+
+      .encabezado__nombre {
+        letter-spacing: 0.07rem;
+      }
+    }
+  }
+
+  // Logo
+  &__logo {
+    width: 48px;
+    height: 48px;
+
+    object-fit: cover;
+
+    border: 1px solid $color-borde;
+    border-radius: 14px;
+
+    box-shadow:
+      0 0 0 4px rgba($colorseis, 0.04),
+      0 8px 22px rgba($fondo2, 0.45);
+
+    transition:
+      transform 0.35s ease,
+      border-color 0.35s ease,
+      box-shadow 0.35s ease;
+  }
+
+  // Nombre de la empresa
+  &__nombre {
+    color: inherit;
+
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.03rem;
+    white-space: nowrap;
+
+    transition: letter-spacing 0.35s ease;
+
+    @include escritorio {
+      font-size: 1.1rem;
+    }
+  }
+
+  // Botón hamburguesa
+  &__boton {
+    padding: 0.5rem 0.6rem;
+
+    background-color: rgba($colorseis, 0.04);
+
+    border: 1px solid $color-borde;
+    border-radius: 11px;
+
+    box-shadow: none;
+
+    transition:
+      background-color 0.3s ease,
+      border-color 0.3s ease,
+      transform 0.3s ease;
+
+    &:hover {
+      background-color: rgba($colorseis, 0.1);
+      border-color: rgba($colorseis, 0.35);
+      transform: translateY(-1px);
     }
 
-        img{
-        width: 50px;
-        padding: 2px;
-        }
-        div{
-            h1{
-                span{
-                    font-size: 1.2rem;
-                    padding: 20px;
-                }
-            }
-            li{
-                font-size: 1.2rem;  
-            }
-            li:hover{
-            text-decoration: underline;
-        }
-            span{
-                color: rgb(0, 0, 0);
-                
+    &:focus {
+      border-color: rgba($colorseis, 0.45);
+      box-shadow: 0 0 0 4px rgba($colorseis, 0.08);
+    }
 
-            }
- 
-            .hcss{
-                @include nav{
-                display: flexbox;
-                justify-content: end;
+    .navbar-toggler-icon {
+      filter: invert(1) opacity(0.8);
+    }
+  }
 
-                }
-            }
-        }
+  // Contenedor del menú
+  &__navegacion {
+    @include escritorio {
+      justify-content: flex-end;
+    }
 
+    @include movil {
+      margin-top: 0.9rem;
+      padding: 0.85rem;
+
+      background: rgba($colorcuatro, 0.96);
+
+      border: 1px solid $color-borde;
+      border-radius: 16px;
+
+      box-shadow: 0 18px 45px rgba($fondo2, 0.55);
+    }
+  }
+
+  // Lista principal
+  &__lista {
+    align-items: stretch;
+    gap: 0.55rem;
+
+    @include escritorio {
+      display: grid !important;
+      grid-template-columns: repeat(4, 135px);
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    > .nav-item {
+      width: 100%;
+      margin: 0;
+    }
+  }
+
+  // Enlaces principales
+  &__enlace {
+    position: relative;
+
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: 42px;
+    min-height: 42px;
+
+    padding: 0.55rem 0.65rem !important;
+
+    overflow: hidden;
+
+    color: $color-texto-secundario !important;
+
+    font-size: 0.9rem;
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: 0.01rem;
+    text-align: center;
+    white-space: nowrap;
+
+    background: linear-gradient(
+      145deg,
+      rgba($colorseis, 0.07),
+      rgba($colorcuatro, 0.85)
+    );
+
+    border: 1px solid rgba($colorseis, 0.15);
+    border-radius: 11px;
+
+    box-shadow:
+      inset 0 1px 0 rgba($colorseis, 0.04),
+      0 5px 14px rgba($fondo2, 0.25);
+
+    transition:
+      color 0.3s ease,
+      background 0.3s ease,
+      border-color 0.3s ease,
+      box-shadow 0.3s ease,
+      transform 0.3s ease;
+
+    // Línea inferior del enlace
+    // Se utiliza ::before para no interferir con la flecha de Bootstrap
+    &::before {
+      content: "";
+
+      position: absolute;
+      bottom: 5px;
+      left: 50%;
+
+      width: 0;
+      max-width: calc(100% - 28px);
+      height: 2px;
+
+      background-color: $color-activo;
+      border-radius: 20px;
+
+      transform: translateX(-50%);
+
+      transition: width 0.3s ease;
+    }
+
+    &:hover,
+    &:focus {
+      color: $color-activo !important;
+
+      background: linear-gradient(
+        145deg,
+        rgba($colorseis, 0.13),
+        rgba($colordos, 0.25)
+      );
+
+      border-color: rgba($colorseis, 0.3);
+
+      box-shadow:
+        inset 0 1px 0 rgba($colorseis, 0.08),
+        0 8px 20px rgba($fondo2, 0.4);
+
+      transform: translateY(-2px);
+
+      &::before {
+        width: 62%;
+      }
+    }
+
+    &:focus-visible {
+      outline: none;
+
+      box-shadow:
+        0 0 0 3px rgba($colorseis, 0.12),
+        0 8px 20px rgba($fondo2, 0.4);
+    }
+
+    @include movil {
+      justify-content: flex-start;
+
+      width: 100%;
+      height: 42px;
+
+      padding-right: 0.9rem !important;
+      padding-left: 0.9rem !important;
+
+      &:hover,
+      &:focus {
+        transform: translateX(4px);
+      }
+
+      &::before {
+        left: 0.9rem;
+        transform: none;
+      }
+
+      &:hover::before,
+      &:focus::before {
+        width: 42px;
+      }
+    }
+  }
+
+  // Flecha de Nuestros servicios
+  .dropdown-toggle {
+    gap: 0.35rem;
+
+    &::after {
+      position: static;
+
+      margin-top: 0;
+      margin-left: 0.2rem;
+
+      vertical-align: middle;
+
+      transition: transform 0.3s ease;
+    }
+
+    &[aria-expanded="true"] {
+      color: $color-activo !important;
+
+      &::after {
+        transform: rotate(180deg);
+      }
+
+      &::before {
+        width: 62%;
+      }
+    }
+  }
+
+  // Enlace activo
+  &__enlace--activo {
+    color: $color-activo !important;
+
+    // Línea más corta y cerrada dentro del botón
+    &::before {
+      width: 62%;
+      max-width: 85px;
+    }
+  }
+
+  // Contacto igual que los demás
+  &__enlace--contacto {
+    width: 100%;
+    height: 42px;
+    min-height: 42px;
+    margin: 0;
+
+    color: $color-texto-secundario !important;
+
+    background: linear-gradient(
+      145deg,
+      rgba($colorseis, 0.07),
+      rgba($colorcuatro, 0.85)
+    );
+
+    border: 1px solid rgba($colorseis, 0.15);
+
+    box-shadow:
+      inset 0 1px 0 rgba($colorseis, 0.04),
+      0 5px 14px rgba($fondo2, 0.25);
+
+    &:hover,
+    &:focus {
+      color: $color-activo !important;
+
+      background: linear-gradient(
+        145deg,
+        rgba($colorseis, 0.13),
+        rgba($colordos, 0.25)
+      );
+
+      border-color: rgba($colorseis, 0.3);
+
+      box-shadow:
+        inset 0 1px 0 rgba($colorseis, 0.08),
+        0 8px 20px rgba($fondo2, 0.4);
+    }
+
+    @include escritorio {
+      margin-left: 0;
+
+      padding-right: 0.65rem !important;
+      padding-left: 0.65rem !important;
+    }
+  }
+
+  // Menú desplegable
+  &__submenu {
+    min-width: 220px;
+
+    margin-top: 0.6rem !important;
+    padding: 0.55rem;
+
+    background: rgba($colorcuatro, 0.98);
+
+    border: 1px solid $color-borde;
+    border-radius: 14px;
+
+    box-shadow: 0 20px 50px rgba($fondo2, 0.65);
+
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+
+    @include escritorio {
+      left: 50% !important;
+
+      animation: mostrar-submenu 0.25s ease;
+
+      transform: translateX(-50%);
+    }
+
+    @include movil {
+      position: static !important;
+
+      width: 100%;
+
+      margin-top: 0.4rem !important;
+
+      transform: none !important;
+
+      box-shadow: none;
+    }
+  }
+
+  // Enlaces del submenú
+  &__submenu-enlace {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    min-height: 40px;
+
+    padding: 0.7rem 0.9rem;
+
+    color: $color-texto-secundario;
+
+    font-size: 0.9rem;
+
+    border-radius: 9px;
+
+    transition:
+      color 0.3s ease,
+      background-color 0.3s ease,
+      padding-left 0.3s ease;
+
+    &::before {
+      content: "";
+
+      position: absolute;
+      top: 50%;
+      left: 0.55rem;
+
+      width: 5px;
+      height: 5px;
+
+      background-color: $colorseis;
+      border-radius: 50%;
+
+      opacity: 0;
+
+      transform: translateY(-50%);
+
+      transition: opacity 0.3s ease;
+    }
+
+    &:hover,
+    &:focus {
+      color: $color-activo;
+
+      background: linear-gradient(
+        90deg,
+        rgba($colorseis, 0.1),
+        transparent
+      );
+
+      padding-left: 1.4rem;
+
+      &::before {
+        opacity: 1;
+      }
+    }
+
+    &:active {
+      color: $color-activo;
+      background-color: rgba($colorseis, 0.12);
+    }
+  }
+}
+
+// Animación de escritorio
+@keyframes mostrar-submenu {
+  from {
+    opacity: 0;
+
+    transform:
+      translateX(-50%)
+      translateY(10px)
+      scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+
+    transform:
+      translateX(-50%)
+      translateY(0)
+      scale(1);
+  }
+}
+
+// Diseño móvil
+@include movil {
+  .encabezado {
+    &__lista {
+      display: flex !important;
+      flex-direction: column;
+
+      width: 100%;
+
+      gap: 0.4rem;
+    }
+
+    &__lista > .nav-item {
+      width: 100%;
+    }
+
+    &__enlace {
+      width: 100%;
+    }
+
+    &__submenu {
+      animation: mostrar-submenu-movil 0.25s ease;
+    }
+  }
+}
+
+// Animación móvil
+@keyframes mostrar-submenu-movil {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+// Pantallas pequeñas
+@media (max-width: 480px) {
+  .encabezado {
+    .navbar {
+      min-height: 66px;
+      padding: 0.55rem 0.75rem;
+    }
+
+    &__logo {
+      width: 42px;
+      height: 42px;
+
+      border-radius: 11px;
+    }
+
+    &__nombre {
+      max-width: 125px;
+
+      overflow: hidden;
+
+      font-size: 0.88rem;
+
+      text-overflow: ellipsis;
+    }
+
+    &__marca {
+      gap: 0.5rem;
+    }
+
+    &__navegacion {
+      padding: 0.75rem;
+    }
+  }
 }
