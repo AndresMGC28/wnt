@@ -1,0 +1,1403 @@
+@mixin nosotros-tableta {
+  @media (min-width: 650px) {
+    @content;
+  }
+}
+
+@mixin nosotros-escritorio {
+  @media (min-width: $media-dos) {
+    @content;
+  }
+}
+
+/* =========================================
+   ANIMACIONES
+========================================= */
+
+@keyframes nosotros-aparecer {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes nosotros-subir {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes nosotros-escalar {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* =========================================
+   CONTENEDOR GENERAL
+========================================= */
+
+.pagina-nosotros {
+  width: 100%;
+  overflow: hidden;
+
+  color: $colorseis;
+
+  background:
+    radial-gradient(
+      circle at 50% -10%,
+      #162220 0%,
+      #0d1413 22%,
+      #050706 45%,
+      $fondo2 75%
+    );
+
+  animation: nosotros-aparecer 0.8s ease;
+}
+
+/* =========================================
+   PORTADA
+========================================= */
+
+.nosotros-hero {
+  position: relative;
+  isolation: isolate;
+
+  display: flex;
+  align-items: center;
+
+  width: calc(100% - 20px);
+  min-height: 550px;
+  margin: 15px auto 90px;
+  padding: 35px 22px;
+
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba($fondo2, 0.95) 0%,
+      rgba($fondo2, 0.8) 48%,
+      rgba($fondo2, 0.4) 100%
+    ),
+    url("../img/10.jpg");
+
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+
+  border: 1px solid rgba($colorseis, 0.16);
+  border-radius: 24px;
+
+  box-shadow:
+    0 28px 65px rgba($fondo2, 0.7),
+    inset 0 1px 0 rgba($colorseis, 0.08);
+
+  animation: nosotros-escalar 1s ease both;
+
+  &::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+
+    background:
+      linear-gradient(
+        180deg,
+        transparent 50%,
+        rgba($fondo2, 0.78) 100%
+      );
+  }
+
+  &::after {
+    content: "";
+
+    position: absolute;
+    top: -170px;
+    right: -120px;
+    z-index: -1;
+
+    width: 430px;
+    height: 430px;
+
+    background:
+      radial-gradient(
+        circle,
+        rgba($colorseis, 0.11),
+        transparent 68%
+      );
+
+    border-radius: 50%;
+  }
+
+  @include nosotros-escritorio {
+    width: 95%;
+    min-height: 620px;
+    margin-top: 24px;
+    margin-bottom: 110px;
+    padding: 65px;
+
+    border-radius: 32px;
+  }
+
+  &__contenido {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    max-width: 780px;
+
+    animation: nosotros-subir 0.9s ease 0.25s both;
+  }
+
+  &__titulo {
+    max-width: 760px;
+    margin: 0;
+
+    color: rgb(250, 250, 250);
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.3rem, 7vw, 5rem);
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: -0.045em;
+
+    text-shadow:
+      0 5px 26px rgba($fondo2, 0.9),
+      0 2px 3px $fondo2;
+  }
+
+  &__descripcion {
+    max-width: 650px;
+    margin: 30px 0 0;
+
+    color: rgba($colorseis, 0.9);
+
+    font-size: clamp(1rem, 2vw, 1.15rem);
+    line-height: 1.75;
+  }
+
+  &__acciones {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    margin-top: 32px;
+
+    @include nosotros-tableta {
+      flex-direction: row;
+    }
+  }
+
+  &__boton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    min-height: 50px;
+    padding: 12px 22px;
+
+    color: rgb(245, 245, 245);
+    text-decoration: none;
+
+    border-radius: 13px;
+
+    font-size: 0.94rem;
+    font-weight: 600;
+
+    transition:
+      color 0.3s ease,
+      background-color 0.3s ease,
+      border-color 0.3s ease,
+      box-shadow 0.3s ease,
+      transform 0.3s ease;
+
+    span {
+      transition: transform 0.3s ease;
+    }
+
+    &:hover {
+      color: rgb(255, 255, 255);
+      transform: translateY(-3px);
+
+      span {
+        transform: translateX(5px);
+      }
+    }
+
+    &:focus-visible {
+      outline: 2px solid rgba($colorseis, 0.7);
+      outline-offset: 4px;
+    }
+
+    &--principal {
+      background:
+        linear-gradient(
+          135deg,
+          rgba($colordos, 0.98),
+          rgba($colordies, 0.98)
+        );
+
+      border: 1px solid rgba($colorseis, 0.22);
+
+      box-shadow:
+        0 13px 30px rgba($fondo2, 0.5),
+        inset 0 1px 0 rgba($colorseis, 0.08);
+
+      &:hover {
+        border-color: rgba($colorseis, 0.38);
+
+        box-shadow:
+          0 18px 38px rgba($fondo2, 0.65),
+          0 0 20px rgba($colorseis, 0.07);
+      }
+    }
+
+    &--secundario {
+      background-color: rgba($fondo2, 0.35);
+
+      border: 1px solid rgba($colorseis, 0.18);
+
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+
+      &:hover {
+        background-color: rgba($colorseis, 0.08);
+        border-color: rgba($colorseis, 0.3);
+      }
+    }
+  }
+
+  &__decoracion {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    overflow: hidden;
+    pointer-events: none;
+
+    span {
+      position: absolute;
+
+      display: block;
+
+      border: 1px solid rgba($colorseis, 0.09);
+      border-radius: 50%;
+
+      &:first-child {
+        top: -100px;
+        right: 10%;
+
+        width: 320px;
+        height: 320px;
+      }
+
+      &:last-child {
+        right: -90px;
+        bottom: -140px;
+
+        width: 300px;
+        height: 300px;
+
+        background:
+          radial-gradient(
+            circle,
+            rgba($colorseis, 0.07),
+            transparent 70%
+          );
+      }
+    }
+  }
+}
+
+/* =========================================
+   TÍTULOS DE SECCIÓN
+========================================= */
+
+.nosotros-seccion {
+  &__encabezado {
+    width: 100%;
+    max-width: 790px;
+    margin: 0 auto 48px;
+    padding: 0 20px;
+
+    text-align: center;
+  }
+
+  &__etiqueta {
+    display: inline-block;
+
+    margin-bottom: 12px;
+
+    color: $colorcinco;
+
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  &__titulo {
+    margin: 0;
+
+    color: rgb(248, 248, 248);
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.035em;
+  }
+
+  &__descripcion {
+    max-width: 650px;
+    margin: 18px auto 0;
+
+    color: rgba($colorseis, 0.77);
+
+    font-size: 0.98rem;
+    line-height: 1.75;
+  }
+}
+
+/* =========================================
+   QUIÉNES SOMOS
+========================================= */
+
+.nosotros-identidad {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+
+  width: calc(100% - 28px);
+  max-width: 1200px;
+  margin: 0 auto 110px;
+  padding: 30px 23px;
+
+  background:
+    radial-gradient(
+      circle at 100% 0%,
+      rgba($colorseis, 0.07),
+      transparent 35%
+    ),
+    linear-gradient(
+      145deg,
+      rgba($colorseis, 0.045),
+      rgba($colorcuatro, 0.97)
+    );
+
+  border: 1px solid rgba($colorseis, 0.12);
+  border-radius: 24px;
+
+  box-shadow:
+    0 24px 55px rgba($fondo2, 0.55),
+    inset 0 1px 0 rgba($colorseis, 0.04);
+
+  @include nosotros-escritorio {
+    grid-template-columns: 1.15fr 0.85fr;
+    align-items: center;
+    gap: 65px;
+
+    width: 95%;
+    padding: 55px;
+
+    border-radius: 28px;
+  }
+
+  &__contenido {
+    p {
+      margin: 20px 0 0;
+
+      color: rgba($colorseis, 0.8);
+
+      font-size: 0.97rem;
+      line-height: 1.8;
+    }
+  }
+
+  &__frase {
+    margin: 27px 0 0;
+    padding: 18px 20px 18px 24px;
+
+    color: rgba($colorseis, 0.9);
+
+    background-color: rgba($colorseis, 0.035);
+
+    border: 1px solid rgba($colorseis, 0.1);
+    border-left: 3px solid rgba($colorseis, 0.55);
+    border-radius: 0 14px 14px 0;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1rem;
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  &__visual {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+  }
+
+  &__imagen {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    max-width: 430px;
+    min-height: 350px;
+    padding: 35px;
+
+    overflow: hidden;
+
+    background:
+      radial-gradient(
+        circle at 50% 45%,
+        rgba($colorseis, 0.1),
+        transparent 62%
+      ),
+      rgba($fondo2, 0.28);
+
+    border: 1px solid rgba($colorseis, 0.12);
+    border-radius: 24px;
+
+    box-shadow:
+      inset 0 1px 0 rgba($colorseis, 0.04),
+      0 20px 45px rgba($fondo2, 0.45);
+
+    &::before {
+      content: "";
+
+      position: absolute;
+      inset: 22px;
+
+      border: 1px solid rgba($colorseis, 0.06);
+      border-radius: 20px;
+
+      pointer-events: none;
+    }
+
+    img {
+      position: relative;
+      z-index: 2;
+
+      display: block;
+
+      width: min(100%, 260px);
+      aspect-ratio: 1 / 1;
+
+      object-fit: cover;
+
+      border: 1px solid rgba($colorseis, 0.2);
+      border-radius: 28px;
+
+      box-shadow:
+        0 24px 50px rgba($fondo2, 0.72),
+        0 0 0 8px rgba($colorseis, 0.035);
+
+      transition:
+        transform 0.4s ease,
+        border-color 0.4s ease,
+        box-shadow 0.4s ease;
+    }
+
+    &:hover img {
+      border-color: rgba($colorseis, 0.35);
+
+      box-shadow:
+        0 30px 60px rgba($fondo2, 0.8),
+        0 0 0 10px rgba($colorseis, 0.045);
+
+      transform: scale(1.05);
+    }
+  }
+}
+
+/* =========================================
+   MISIÓN, VISIÓN Y OBJETIVO
+========================================= */
+
+.nosotros-proposito {
+  width: 100%;
+  margin-bottom: 110px;
+}
+
+/* Línea de tiempo */
+
+.nosotros-timeline {
+  position: relative;
+
+  width: calc(100% - 28px);
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 10px 0;
+
+  &::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 22px;
+
+    width: 2px;
+
+    background:
+      linear-gradient(
+        180deg,
+        transparent,
+        rgba($colorseis, 0.28) 10%,
+        rgba($colorseis, 0.28) 90%,
+        transparent
+      );
+
+    border-radius: 20px;
+  }
+
+  @include nosotros-escritorio {
+    width: 95%;
+
+    &::before {
+      left: 50%;
+      transform: translateX(-50%);
+    }
+  }
+
+  &__item {
+    position: relative;
+
+    display: grid;
+    grid-template-columns: 44px 1fr;
+    gap: 18px;
+
+    width: 100%;
+    margin-bottom: 30px;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+
+    @include nosotros-escritorio {
+      grid-template-columns: 1fr 80px 1fr;
+      align-items: center;
+      gap: 0;
+
+      margin-bottom: 40px;
+    }
+  }
+
+  &__punto {
+    position: relative;
+    z-index: 3;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 44px;
+    height: 44px;
+
+    color: rgb(240, 240, 240);
+
+    background:
+      linear-gradient(
+        145deg,
+        rgba($colordos, 0.98),
+        rgba($colordies, 0.98)
+      );
+
+    border: 1px solid rgba($colorseis, 0.22);
+    border-radius: 14px;
+
+    box-shadow:
+      0 12px 28px rgba($fondo2, 0.55),
+      0 0 0 6px rgba($colorseis, 0.025);
+
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+
+    transition:
+      transform 0.35s ease,
+      border-color 0.35s ease,
+      box-shadow 0.35s ease;
+
+    @include nosotros-escritorio {
+      grid-column: 2;
+      grid-row: 1;
+
+      width: 58px;
+      height: 58px;
+      margin: 0 auto;
+
+      border-radius: 17px;
+      font-size: 0.78rem;
+    }
+  }
+
+  &__card {
+    position: relative;
+
+    padding: 25px;
+
+    background:
+      radial-gradient(
+        circle at 100% 0%,
+        rgba($colorseis, 0.07),
+        transparent 38%
+      ),
+      linear-gradient(
+        145deg,
+        rgba($colorseis, 0.05),
+        rgba($colorcuatro, 0.98)
+      );
+
+    border: 1px solid rgba($colorseis, 0.12);
+    border-radius: 20px;
+
+    box-shadow:
+      0 18px 40px rgba($fondo2, 0.46),
+      inset 0 1px 0 rgba($colorseis, 0.04);
+
+    transition:
+      border-color 0.35s ease,
+      box-shadow 0.35s ease,
+      transform 0.35s ease;
+
+    &::before {
+      content: "";
+
+      position: absolute;
+      top: 22px;
+      left: -8px;
+
+      width: 16px;
+      height: 16px;
+
+      background-color: $colorcuatro;
+
+      border-bottom: 1px solid rgba($colorseis, 0.12);
+      border-left: 1px solid rgba($colorseis, 0.12);
+
+      transform: rotate(45deg);
+
+      @include nosotros-escritorio {
+        display: none;
+      }
+    }
+
+    h3 {
+      margin: 0 0 12px;
+
+      color: rgb(245, 245, 245);
+
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+    }
+
+    p {
+      margin: 0;
+
+      color: rgba($colorseis, 0.75);
+
+      font-size: 0.92rem;
+      line-height: 1.75;
+
+      + p {
+        margin-top: 13px;
+      }
+    }
+  }
+
+  &__etiqueta {
+    display: inline-block;
+
+    margin-bottom: 8px;
+
+    color: $colorcinco;
+
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  &__item:hover {
+    .nosotros-timeline__punto {
+      border-color: rgba($colorseis, 0.4);
+
+      box-shadow:
+        0 18px 36px rgba($fondo2, 0.68),
+        0 0 0 8px rgba($colorseis, 0.04);
+
+      transform: scale(1.07);
+    }
+
+    .nosotros-timeline__card {
+      border-color: rgba($colorseis, 0.27);
+
+      box-shadow:
+        0 25px 52px rgba($fondo2, 0.62),
+        0 0 20px rgba($colorseis, 0.05);
+
+      transform: translateY(-5px);
+    }
+  }
+
+  /* Misión y objetivo a la izquierda */
+
+  &__item--izquierda {
+    @include nosotros-escritorio {
+      .nosotros-timeline__card {
+        grid-column: 1;
+        grid-row: 1;
+
+        margin-right: 42px;
+
+        text-align: right;
+
+        &::after {
+          content: "";
+
+          position: absolute;
+          top: 50%;
+          right: -42px;
+
+          width: 42px;
+          height: 1px;
+
+          background:
+            linear-gradient(
+              90deg,
+              rgba($colorseis, 0.22),
+              transparent
+            );
+        }
+      }
+    }
+  }
+
+  /* Visión a la derecha */
+
+  &__item--derecha {
+    @include nosotros-escritorio {
+      .nosotros-timeline__card {
+        grid-column: 3;
+        grid-row: 1;
+
+        margin-left: 42px;
+
+        text-align: left;
+
+        &::after {
+          content: "";
+
+          position: absolute;
+          top: 50%;
+          left: -42px;
+
+          width: 42px;
+          height: 1px;
+
+          background:
+            linear-gradient(
+              90deg,
+              transparent,
+              rgba($colorseis, 0.22)
+            );
+        }
+      }
+    }
+  }
+}
+
+/* =========================================
+   HISTORIA
+========================================= */
+
+.nosotros-historia {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 45px;
+
+  width: calc(100% - 28px);
+  max-width: 1200px;
+  margin: 0 auto 110px;
+  padding: 32px 23px;
+
+  background:
+    radial-gradient(
+      circle at 0% 0%,
+      rgba($colorseis, 0.07),
+      transparent 38%
+    ),
+    linear-gradient(
+      145deg,
+      rgba($colordos, 0.12),
+      rgba($colorcuatro, 0.98)
+    );
+
+  border: 1px solid rgba($colorseis, 0.13);
+  border-radius: 25px;
+
+  box-shadow:
+    0 25px 60px rgba($fondo2, 0.58),
+    inset 0 1px 0 rgba($colorseis, 0.04);
+
+  @include nosotros-escritorio {
+    grid-template-columns: 0.95fr 1.05fr;
+    align-items: center;
+    gap: 70px;
+
+    width: 95%;
+    padding: 55px;
+
+    border-radius: 28px;
+  }
+
+  &__contenido {
+    p {
+      margin: 20px 0 0;
+
+      color: rgba($colorseis, 0.78);
+
+      font-size: 0.95rem;
+      line-height: 1.8;
+    }
+  }
+
+  &__imagen {
+    position: relative;
+
+    min-height: 430px;
+
+    overflow: hidden;
+
+    background-color: rgba($fondo2, 0.3);
+
+    border: 1px solid rgba($colorseis, 0.13);
+    border-radius: 23px;
+
+    box-shadow:
+      0 24px 52px rgba($fondo2, 0.62),
+      inset 0 1px 0 rgba($colorseis, 0.04);
+
+    img {
+      display: block;
+
+      width: 100%;
+      height: 100%;
+      min-height: 430px;
+
+      object-fit: cover;
+
+      filter: grayscale(0.22) brightness(0.7);
+
+      transition:
+        filter 0.45s ease,
+        transform 0.45s ease;
+    }
+
+    &::after {
+      content: "";
+
+      position: absolute;
+      inset: 0;
+
+      background:
+        linear-gradient(
+          180deg,
+          transparent 30%,
+          rgba($fondo2, 0.92) 100%
+        );
+
+      pointer-events: none;
+    }
+
+    &:hover img {
+      filter: grayscale(0) brightness(0.82);
+      transform: scale(1.045);
+    }
+  }
+
+  &__imagen-informacion {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 2;
+
+    padding: 30px;
+
+    span {
+      display: inline-block;
+
+      margin-bottom: 9px;
+
+      color: $colorcinco;
+
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    h3 {
+      margin: 0;
+
+      color: rgb(250, 250, 250);
+
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      line-height: 1.25;
+    }
+
+    p {
+      max-width: 430px;
+      margin: 12px 0 0;
+
+      color: rgba($colorseis, 0.75);
+
+      font-size: 0.83rem;
+      line-height: 1.65;
+    }
+  }
+}
+
+/* =========================================
+   VALORES
+========================================= */
+
+.nosotros-valores {
+  width: 100%;
+  margin-bottom: 110px;
+
+  &__contenedor {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+
+    width: calc(100% - 28px);
+    max-width: 1200px;
+    margin: 0 auto;
+
+    @include nosotros-tableta {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include nosotros-escritorio {
+      grid-template-columns: repeat(3, 1fr);
+      width: 95%;
+    }
+  }
+}
+
+.nosotros-valor {
+  position: relative;
+
+  min-height: 230px;
+  padding: 25px;
+
+  background:
+    radial-gradient(
+      circle at 100% 0%,
+      rgba($colorseis, 0.055),
+      transparent 40%
+    ),
+    linear-gradient(
+      145deg,
+      rgba($colorseis, 0.045),
+      rgba($colorcuatro, 0.97)
+    );
+
+  border: 1px solid rgba($colorseis, 0.11);
+  border-radius: 19px;
+
+  box-shadow:
+    0 17px 38px rgba($fondo2, 0.45),
+    inset 0 1px 0 rgba($colorseis, 0.04);
+
+  transition:
+    border-color 0.35s ease,
+    box-shadow 0.35s ease,
+    transform 0.35s ease;
+
+  &:hover {
+    border-color: rgba($colorseis, 0.25);
+
+    box-shadow:
+      0 24px 50px rgba($fondo2, 0.62),
+      0 0 20px rgba($colorseis, 0.04);
+
+    transform: translateY(-7px);
+  }
+
+  &__numero {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 43px;
+    height: 43px;
+    margin-bottom: 22px;
+
+    color: rgba($colorseis, 0.58);
+
+    background-color: rgba($colorseis, 0.04);
+
+    border: 1px solid rgba($colorseis, 0.11);
+    border-radius: 12px;
+
+    font-size: 0.75rem;
+    font-weight: 700;
+  }
+
+  h3 {
+    margin: 0 0 12px;
+
+    color: rgb(245, 245, 245);
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+  }
+
+  p {
+    margin: 0;
+
+    color: rgba($colorseis, 0.72);
+
+    font-size: 0.87rem;
+    line-height: 1.7;
+  }
+}
+
+/* =========================================
+   LLAMADA A LA ACCIÓN
+========================================= */
+
+.nosotros-cta {
+  position: relative;
+  isolation: isolate;
+
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+
+  width: calc(100% - 28px);
+  max-width: 1200px;
+  margin: 0 auto 105px;
+  padding: 35px 24px;
+
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      circle at 90% 10%,
+      rgba($colorseis, 0.09),
+      transparent 35%
+    ),
+    linear-gradient(
+      135deg,
+      rgba($colordos, 0.22),
+      rgba($colorcuatro, 0.98)
+    );
+
+  border: 1px solid rgba($colorseis, 0.15);
+  border-radius: 24px;
+
+  box-shadow:
+    0 28px 65px rgba($fondo2, 0.65),
+    inset 0 1px 0 rgba($colorseis, 0.05);
+
+  @include nosotros-escritorio {
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 50px;
+
+    width: 95%;
+    padding: 50px 55px;
+
+    border-radius: 28px;
+  }
+
+  &::before {
+    content: "";
+
+    position: absolute;
+    top: -130px;
+    right: -110px;
+    z-index: -1;
+
+    width: 300px;
+    height: 300px;
+
+    border: 1px solid rgba($colorseis, 0.08);
+    border-radius: 50%;
+  }
+
+  &__etiqueta {
+    display: inline-block;
+
+    margin-bottom: 12px;
+
+    color: $colorcinco;
+
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  h2 {
+    max-width: 700px;
+    margin: 0;
+
+    color: rgb(250, 250, 250);
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2rem, 5vw, 3.4rem);
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: -0.035em;
+  }
+
+  p {
+    max-width: 630px;
+    margin: 18px 0 0;
+
+    color: rgba($colorseis, 0.77);
+
+    font-size: 0.96rem;
+    line-height: 1.75;
+  }
+
+  &__acciones {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+
+    @include nosotros-tableta {
+      flex-direction: row;
+    }
+
+    @include nosotros-escritorio {
+      flex-direction: column;
+      min-width: 235px;
+    }
+  }
+
+  &__boton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 48px;
+    padding: 12px 20px;
+
+    color: rgb(245, 245, 245);
+    text-decoration: none;
+
+    border-radius: 12px;
+
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-align: center;
+
+    transition:
+      color 0.3s ease,
+      background-color 0.3s ease,
+      border-color 0.3s ease,
+      box-shadow 0.3s ease,
+      transform 0.3s ease;
+
+    &:hover {
+      color: rgb(255, 255, 255);
+      transform: translateY(-3px);
+    }
+
+    &:focus-visible {
+      outline: 2px solid rgba($colorseis, 0.7);
+      outline-offset: 4px;
+    }
+
+    &--principal {
+      background:
+        linear-gradient(
+          135deg,
+          rgba($colordos, 0.98),
+          rgba($colordies, 0.98)
+        );
+
+      border: 1px solid rgba($colorseis, 0.2);
+
+      box-shadow: 0 12px 27px rgba($fondo2, 0.42);
+
+      &:hover {
+        border-color: rgba($colorseis, 0.35);
+
+        box-shadow:
+          0 17px 35px rgba($fondo2, 0.6),
+          0 0 17px rgba($colorseis, 0.06);
+      }
+    }
+
+    &--secundario {
+      background-color: rgba($colorseis, 0.04);
+
+      border: 1px solid rgba($colorseis, 0.15);
+
+      &:hover {
+        background-color: rgba($colorseis, 0.08);
+        border-color: rgba($colorseis, 0.28);
+      }
+    }
+  }
+}
+
+/* =========================================
+   PANTALLAS PEQUEÑAS
+========================================= */
+
+@media (max-width: 480px) {
+  .nosotros-hero {
+    width: calc(100% - 14px);
+    min-height: 530px;
+    margin-top: 8px;
+    margin-bottom: 70px;
+    padding: 30px 18px;
+
+    border-radius: 19px;
+
+    &__titulo {
+      font-size: 2.25rem;
+    }
+
+    &__descripcion {
+      font-size: 0.93rem;
+    }
+  }
+
+  .nosotros-identidad,
+  .nosotros-historia,
+  .nosotros-cta {
+    width: calc(100% - 18px);
+    padding: 25px 18px;
+
+    border-radius: 20px;
+  }
+
+  .nosotros-identidad__imagen {
+    min-height: 280px;
+    padding: 25px;
+
+    img {
+      width: min(100%, 210px);
+    }
+  }
+
+  .nosotros-timeline,
+  .nosotros-valores__contenedor {
+    width: calc(100% - 18px);
+  }
+
+  .nosotros-timeline {
+    &::before {
+      left: 20px;
+    }
+
+    &__item {
+      grid-template-columns: 40px 1fr;
+      gap: 12px;
+
+      margin-bottom: 22px;
+    }
+
+    &__punto {
+      width: 40px;
+      height: 40px;
+
+      border-radius: 12px;
+
+      font-size: 0.68rem;
+    }
+
+    &__card {
+      padding: 20px;
+
+      h3 {
+        font-size: 1.25rem;
+      }
+
+      p {
+        font-size: 0.86rem;
+      }
+    }
+  }
+
+  .nosotros-historia__imagen {
+    min-height: 340px;
+
+    img {
+      min-height: 340px;
+    }
+  }
+
+  .nosotros-historia__imagen-informacion {
+    padding: 22px;
+
+    h3 {
+      font-size: 1.25rem;
+    }
+  }
+
+  .nosotros-valor {
+    min-height: auto;
+    padding: 22px;
+  }
+}
+
+/* =========================================
+   ACCESIBILIDAD
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .pagina-nosotros,
+  .nosotros-hero,
+  .nosotros-hero__contenido {
+    animation: none;
+  }
+
+  .nosotros-identidad__imagen img,
+  .nosotros-timeline__punto,
+  .nosotros-timeline__card,
+  .nosotros-historia__imagen img,
+  .nosotros-valor,
+  .nosotros-cta__boton {
+    transition: none;
+  }
+}
