@@ -1,35 +1,821 @@
+
 <!DOCTYPE html>
-<html>
-    <head>
-        <title>Cableado de Red</title>
+<html lang="es">
 
-    </head>
-    <body>
-        <header>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        </header>
-        <main>
+    <meta name="author" content="The White Night Tech">
+    <meta name="description"
+        content="Servicios profesionales de cableado estructurado, instalación y organización de redes para empresas y negocios.">
 
-                   
-            <section id="CR">
-                <h2>Cableado De Red</h2>
-                <p>El cableado de red es el sistema de cables que conecta todos los dispositivos de una red entre sí. Es lo que permite que las computadoras, impresoras, cámaras, teléfonos IP, servidores, etc., se comuniquen y accedan a internet dentro de un negocio, oficina o casa.</p>
-                <h3>¿Por qué tu negocio necesita un buen cableado de red?</h3>
-                <p>El cableado de red es la columna vertebral de tu conexión a internet y comunicación interna. Si tienes computadoras, impresoras, cámaras, servidores o cualquier equipo conectado, necesitas una red confiable, rápida y bien organizada.</p>
-                <p>A diferencia del WiFi, el cableado estructurado ofrece una conexión más rápida, estable y segura. Ideal para oficinas, tiendas, consultorios o cualquier lugar donde se necesite productividad sin interrupciones.</p>
-                <h3>Red ordenada y profesional</h3>
-                <p>Nada de cables sueltos o conexiones improvisadas. Un buen cableado mejora la imagen de tu negocio y evita problemas técnicos por instalaciones mal hechas.</p>
-                <p>Te instalamos una red pensando en el futuro. ¿Agregarás más computadoras? ¿Cámaras de seguridad? ¿Un servidor? El cableado quedará listo para soportar la expansión sin tener que hacer todo de nuevo.</p>
-                <h3>¿Qué incluye el servicio?</h3>
-                <ul>
-                    <li>Asesoría y diagnóstico</li>
-                    <li>Materiales de calidad</li>
-                    <li>Instalación y pruebas de red</li>
-                    <li>Organización del cableado</li>
-                </ul>
-            </section>
-        <footer>
+    <link rel="icon" type="image/jpeg" href="../img/L4.jpg">
 
-        </footer>
-    </body>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7"
+        crossorigin="anonymous">
+
+    <link rel="stylesheet" href="../css/styles.css">
+
+    <title>Cableado de Red | The White Night Tech</title>
+</head>
+
+<body>
+
+    <!-- HEADER COMPARTIDO -->
+    <header class="encabezado">
+
+        <nav class="navbar navbar-expand-lg">
+
+            <div class="container-fluid encabezado__contenedor">
+
+                <a class="encabezado__marca" href="../index.html">
+
+                    <img src="../img/L4.png"
+                        alt="Logotipo de The White Night Tech"
+                        class="encabezado__logo">
+
+                    <span class="encabezado__nombre">
+                        The White Night Tech
+                    </span>
+
+                </a>
+
+                <button class="navbar-toggler encabezado__boton"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav"
+                    aria-controls="navbarNav"
+                    aria-expanded="false"
+                    aria-label="Abrir menú">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+                <div class="collapse navbar-collapse encabezado__navegacion"
+                    id="navbarNav">
+
+                    <ul class="navbar-nav encabezado__lista ms-auto">
+
+                        <li class="nav-item">
+                            <a class="nav-link encabezado__enlace"
+                                href="../index.html">
+                                Inicio
+                            </a>
+                        </li>
+
+                        <li class="nav-item dropdown">
+
+                            <a class="nav-link dropdown-toggle encabezado__enlace"
+                                href="#"
+                                role="button"
+                                data-bs-toggle="dropdown"
+                                aria-expanded="false">
+
+                                Nuestros servicios
+
+                            </a>
+
+                            <ul class="dropdown-menu encabezado__submenu">
+
+                                <li>
+                                    <a class="dropdown-item encabezado__submenu-enlace"
+                                        href="./Desarrollo.html">
+                                        Desarrollo Web
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a class="dropdown-item encabezado__submenu-enlace"
+                                        href="./Red.html"
+                                        aria-current="page">
+                                        Cableado de Red
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a class="dropdown-item encabezado__submenu-enlace"
+                                        href="../index.html#servicios">
+                                        Bases de Datos
+                                    </a>
+                                </li>
+
+                            </ul>
+
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link encabezado__enlace"
+                                href="./Nosotros.html">
+                                Nosotros
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link encabezado__enlace encabezado__enlace--contacto"
+                                href="../index.html#con">
+                                Contacto
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="pagina-cableado">
+
+        <!-- PRESENTACIÓN -->
+        <section class="red-hero">
+
+            <div class="red-contenedor red-hero__contenedor">
+
+                <div class="red-hero__contenido">
+
+                    <span class="red-etiqueta">
+                        INFRAESTRUCTURA Y CONECTIVIDAD
+                    </span>
+
+                    <h1>
+                        Conexiones sólidas,
+                        <span>comunicaciones sin límites.</span>
+                    </h1>
+
+                    <p>
+                        Diseñamos e instalamos soluciones de cableado
+                        estructurado para conectar tus equipos con
+                        estabilidad, velocidad y seguridad.
+                    </p>
+
+                    <div class="red-hero__botones">
+
+                        <a href="../index.html#con" class="red-boton red-boton--principal">
+                            Solicitar información
+                            <span>→</span>
+                        </a>
+
+                        <a href="#red-servicios" class="red-boton red-boton--secundario">
+                            Conocer el servicio
+                        </a>
+
+                    </div>
+
+                    <div class="red-hero__nota">
+
+                        <span class="red-punto"></span>
+
+                        <p>
+                            Infraestructura preparada para el crecimiento
+                            de tu negocio.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ELEMENTO VISUAL -->
+                <div class="red-hero__visual">
+
+                    <div class="red-visual__encabezado">
+
+                        <span>NETWORK INFRASTRUCTURE</span>
+
+                        <span class="red-visual__estado">
+                            <i></i> CONECTADO
+                        </span>
+
+                    </div>
+
+                    <div class="red-diagrama">
+
+                        <div class="red-nodo red-nodo--central">
+                            <span class="red-nodo__icono">01</span>
+                            <strong>RED PRINCIPAL</strong>
+                            <small>Conexión central</small>
+                        </div>
+
+                        <div class="red-conexiones">
+
+                            <div class="red-conexion"></div>
+                            <div class="red-conexion"></div>
+                            <div class="red-conexion"></div>
+
+                        </div>
+
+                        <div class="red-dispositivos">
+
+                            <div class="red-nodo">
+                                <span class="red-nodo__icono">02</span>
+                                <strong>Equipos</strong>
+                                <small>Computadoras</small>
+                            </div>
+
+                            <div class="red-nodo">
+                                <span class="red-nodo__icono">03</span>
+                                <strong>Servidores</strong>
+                                <small>Almacenamiento</small>
+                            </div>
+
+                            <div class="red-nodo">
+                                <span class="red-nodo__icono">04</span>
+                                <strong>Conexiones</strong>
+                                <small>Comunicación</small>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="red-visual__pie">
+                        <span>ESTABILIDAD</span>
+                        <span>SEGURIDAD</span>
+                        <span>RENDIMIENTO</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- INFORMACIÓN DEL SERVICIO -->
+        <section class="red-introduccion" id="red-servicios">
+
+            <div class="red-contenedor red-introduccion__contenedor">
+
+                <div class="red-introduccion__texto">
+
+                    <span class="red-etiqueta">
+                        NUESTRA ESPECIALIDAD
+                    </span>
+
+                    <h2>
+                        La base de una
+                        <span>conexión confiable.</span>
+                    </h2>
+
+                    <p>
+                        El cableado de red es el sistema de infraestructura
+                        que permite conectar computadoras, impresoras,
+                        cámaras, servidores y otros dispositivos dentro
+                        de una empresa, oficina o negocio.
+                    </p>
+
+                    <p>
+                        En The White Night Tech entendemos que una buena
+                        conexión comienza desde una instalación correctamente
+                        diseñada. Por eso buscamos ofrecer redes organizadas,
+                        funcionales y preparadas para las necesidades
+                        actuales y futuras de cada cliente.
+                    </p>
+
+                </div>
+
+
+                <div class="red-introduccion__destacado">
+
+                    <span class="red-destacado__numero">01</span>
+
+                    <h3>
+                        Una infraestructura bien construida
+                    </h3>
+
+                    <p>
+                        Una red correctamente instalada ayuda a reducir
+                        problemas de conexión, facilita el mantenimiento
+                        y permite que los dispositivos trabajen de manera
+                        eficiente.
+                    </p>
+
+                    <div class="red-destacado__linea"></div>
+
+                    <span class="red-destacado__texto">
+                        THE WHITE NIGHT TECH
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BENEFICIOS -->
+        <section class="red-beneficios">
+
+            <div class="red-contenedor">
+
+                <div class="red-titulo-seccion">
+
+                    <span class="red-etiqueta">
+                        ¿POR QUÉ ELEGIR UN BUEN CABLEADO?
+                    </span>
+
+                    <h2>
+                        Una red diseñada para
+                        <span>trabajar mejor.</span>
+                    </h2>
+
+                    <p>
+                        Una instalación profesional aporta beneficios
+                        importantes para el funcionamiento de tu negocio.
+                    </p>
+
+                </div>
+
+
+                <div class="red-beneficios__grid">
+
+                    <article class="red-tarjeta">
+
+                        <span class="red-tarjeta__numero">01</span>
+
+                        <div class="red-tarjeta__icono">01</div>
+
+                        <h3>Mayor estabilidad</h3>
+
+                        <p>
+                            Las conexiones cableadas permiten una
+                            comunicación constante entre dispositivos,
+                            reduciendo las interferencias propias
+                            de las conexiones inalámbricas.
+                        </p>
+
+                    </article>
+
+
+                    <article class="red-tarjeta">
+
+                        <span class="red-tarjeta__numero">02</span>
+
+                        <div class="red-tarjeta__icono">02</div>
+
+                        <h3>Organización profesional</h3>
+
+                        <p>
+                            Mantenemos una infraestructura ordenada
+                            que facilita identificar conexiones,
+                            realizar mantenimiento y solucionar
+                            posibles inconvenientes.
+                        </p>
+
+                    </article>
+
+
+                    <article class="red-tarjeta">
+
+                        <span class="red-tarjeta__numero">03</span>
+
+                        <div class="red-tarjeta__icono">03</div>
+
+                        <h3>Preparada para crecer</h3>
+
+                        <p>
+                            Diseñamos instalaciones considerando
+                            futuras ampliaciones, nuevos equipos
+                            y las necesidades de crecimiento
+                            de tu empresa.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SERVICIOS -->
+        <section class="red-servicios">
+
+            <div class="red-contenedor">
+
+                <div class="red-titulo-seccion">
+
+                    <span class="red-etiqueta">
+                        LO QUE OFRECEMOS
+                    </span>
+
+                    <h2>
+                        Soluciones para tu
+                        <span>infraestructura.</span>
+                    </h2>
+
+                    <p>
+                        Nos enfocamos en cada etapa de la instalación
+                        para conseguir una red funcional y organizada.
+                    </p>
+
+                </div>
+
+
+                <div class="red-servicios__grid">
+
+                    <article class="red-servicio">
+
+                        <div class="red-servicio__cabecera">
+                            <span>01</span>
+                            <span class="red-servicio__simbolo">+</span>
+                        </div>
+
+                        <h3>Asesoría y diagnóstico</h3>
+
+                        <p>
+                            Analizamos las necesidades del espacio,
+                            los equipos que se conectarán y los
+                            requerimientos de infraestructura.
+                        </p>
+
+                    </article>
+
+
+                    <article class="red-servicio">
+
+                        <div class="red-servicio__cabecera">
+                            <span>02</span>
+                            <span class="red-servicio__simbolo">+</span>
+                        </div>
+
+                        <h3>Materiales de calidad</h3>
+
+                        <p>
+                            Seleccionamos los materiales y componentes
+                            adecuados para construir una instalación
+                            confiable y funcional.
+                        </p>
+
+                    </article>
+
+
+                    <article class="red-servicio">
+
+                        <div class="red-servicio__cabecera">
+                            <span>03</span>
+                            <span class="red-servicio__simbolo">+</span>
+                        </div>
+
+                        <h3>Instalación de red</h3>
+
+                        <p>
+                            Realizamos la instalación de cableado,
+                            conexiones y puntos de red de acuerdo
+                            con las necesidades del proyecto.
+                        </p>
+
+                    </article>
+
+
+                    <article class="red-servicio">
+
+                        <div class="red-servicio__cabecera">
+                            <span>04</span>
+                            <span class="red-servicio__simbolo">+</span>
+                        </div>
+
+                        <h3>Organización y pruebas</h3>
+
+                        <p>
+                            Organizamos las conexiones y verificamos
+                            el funcionamiento de la infraestructura
+                            instalada.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROCESO DE TRABAJO -->
+        <section class="red-proceso">
+
+            <div class="red-contenedor">
+
+                <div class="red-titulo-seccion">
+
+                    <span class="red-etiqueta">
+                        NUESTRA FORMA DE TRABAJAR
+                    </span>
+
+                    <h2>
+                        De la planificación
+                        <span>a la conexión.</span>
+                    </h2>
+
+                    <p>
+                        Cada proyecto sigue un proceso que permite
+                        organizar el trabajo y atender las necesidades
+                        particulares de cada cliente.
+                    </p>
+
+                </div>
+
+
+                <div class="red-proceso__timeline">
+
+                    <article class="red-paso">
+
+                        <span class="red-paso__numero">01</span>
+
+                        <h3>Diagnóstico</h3>
+
+                        <p>
+                            Identificamos las necesidades de conectividad
+                            y las características del lugar.
+                        </p>
+
+                    </article>
+
+
+                    <article class="red-paso">
+
+                        <span class="red-paso__numero">02</span>
+
+                        <h3>Planificación</h3>
+
+                        <p>
+                            Definimos la distribución de los puntos
+                            de red y los materiales necesarios.
+                        </p>
+
+                    </article>
+
+
+                    <article class="red-paso">
+
+                        <span class="red-paso__numero">03</span>
+
+                        <h3>Instalación</h3>
+
+                        <p>
+                            Ejecutamos el tendido del cableado
+                            y la organización de las conexiones.
+                        </p>
+
+                    </article>
+
+
+                    <article class="red-paso">
+
+                        <span class="red-paso__numero">04</span>
+
+                        <h3>Verificación</h3>
+
+                        <p>
+                            Comprobamos las conexiones y el
+                            funcionamiento de la instalación.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACTO -->
+        <section class="red-contacto">
+
+            <div class="red-contenedor">
+
+                <div class="red-contacto__contenido">
+
+                    <span class="red-etiqueta">
+                        CONECTAMOS TU NEGOCIO
+                    </span>
+
+                    <h2>
+                        Tu infraestructura merece
+                        <span>una conexión a la altura.</span>
+                    </h2>
+
+                    <p>
+                        En The White Night Tech podemos ayudarte a
+                        construir una red organizada, estable y
+                        preparada para tus proyectos.
+                    </p>
+
+                    <a href="../index.html#con"
+                        class="red-boton red-boton--principal">
+
+                        Hablemos de tu proyecto
+                        <span>→</span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER COMPARTIDO -->
+     <footer class="pie-pagina">
+
+    <div class="pie-pagina__contenedor">
+
+      <div class="pie-pagina__marca">
+
+        <a
+          class="pie-pagina__logo-enlace"
+          href="../index.html"
+          aria-label="Ir al inicio de The White Night Tech"
+        >
+
+          <img
+            class="pie-pagina__logo"
+            src="../img/L4.png"
+            alt="Logotipo de The White Night Tech"
+          >
+
+        </a>
+
+        <div class="pie-pagina__marca-texto">
+
+          <h2>
+            The White Night Tech
+          </h2>
+
+          <p>
+            Soluciones digitales, redes y bases de datos adaptadas a las
+            necesidades de cada proyecto.
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="pie-pagina__seccion">
+
+        <h3>
+          Enlaces
+        </h3>
+
+        <nav aria-label="Navegación del pie de página">
+
+          <ul class="pie-pagina__lista">
+
+            <li>
+              <a href="../index.html">
+                Inicio
+              </a>
+            </li>
+
+            <li>
+              <a href="../index.html#servicios">
+                Servicios
+              </a>
+            </li>
+
+            <li>
+              <a href="./Nosotros.html">
+                Nosotros
+              </a>
+            </li>
+
+            <li>
+              <a href="../index.html#contacto">
+                Contacto
+              </a>
+            </li>
+
+          </ul>
+
+        </nav>
+
+      </div>
+
+      <div class="pie-pagina__seccion">
+
+        <h3>
+          Servicios
+        </h3>
+
+        <ul class="pie-pagina__lista">
+
+          <li>
+            <a href="./Desarrollo.html">
+              Desarrollo web
+            </a>
+          </li>
+
+          <li>
+            <a href="./Red.html">
+              Cableado de red
+            </a>
+          </li>
+
+          <li>
+            <a href="./BaseDatos.html">
+              Bases de datos
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+      <div class="pie-pagina__seccion pie-pagina__redes">
+
+        <h3>
+          Síguenos
+        </h3>
+
+        <p>
+          Conoce nuestros proyectos y comunícate con nosotros.
+        </p>
+
+        <div class="pie-pagina__sociales">
+
+          <a
+            class="pie-pagina__social"
+            href="https://github.com/AndresMGC28"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Visitar perfil de GitHub"
+          >
+
+            <img
+              src="../img/g.png"
+              alt=""
+            >
+
+            <span>
+              GitHub
+            </span>
+
+          </a>
+
+          <a
+            class="pie-pagina__social"
+            href="https://api.whatsapp.com/send?phone=525542275376"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Contactar por WhatsApp"
+          >
+
+            <img
+              src="../img/wh1.png"
+              alt=""
+            >
+
+            <span>
+              WhatsApp
+            </span>
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="pie-pagina__inferior">
+
+      <p>
+        © 2026 The White Night Tech. Todos los derechos reservados.
+      </p>
+
+      <p>
+        Diseñado por          Andrés García
+          </p>
+
+    </div>
+
+  </footer>
+
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq"
+        crossorigin="anonymous">
+    </script>
+
+</body>
 </html>
