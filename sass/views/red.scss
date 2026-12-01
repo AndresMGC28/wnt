@@ -1,0 +1,1343 @@
+
+/* ==========================================
+   CABLEADO DE RED
+   THE WHITE NIGHT TECH
+========================================== */
+
+@mixin red-desktop {
+    @media (min-width: $media-dos) {
+        @content;
+    }
+}
+
+
+/* ==========================================
+   CONTENEDOR GENERAL
+========================================== */
+
+.pagina-cableado {
+
+    width: 100%;
+    overflow: hidden;
+    color: $colorseis;
+
+    background:
+        radial-gradient(
+            circle at 80% 10%,
+            rgba(44, 36, 36, 0.18),
+            transparent 35%
+        ),
+        $fondo2;
+
+    * {
+        box-sizing: border-box;
+    }
+
+    h1, h2, h3, p {
+        margin-top: 0;
+    }
+
+    a {
+        text-decoration: none;
+    }
+
+}
+
+.red-contenedor {
+
+    width: 90%;
+    max-width: 1250px;
+    margin: auto;
+
+}
+
+
+/* ==========================================
+   ELEMENTOS GENERALES
+========================================== */
+
+.red-etiqueta {
+
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    color: $colorcinco;
+
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.17rem;
+
+    margin-bottom: 25px;
+
+    &::before {
+
+        content: "";
+
+        width: 25px;
+        height: 1px;
+
+        background: $colorseis;
+
+    }
+
+}
+
+.red-titulo-seccion {
+
+    max-width: 750px;
+
+    margin: 0 auto 55px;
+
+    text-align: center;
+
+    h2 {
+
+        color: $colorseis;
+
+        font-size: clamp(2rem, 4vw, 3.3rem);
+
+        line-height: 1.15;
+
+        font-weight: 700;
+
+        margin-bottom: 20px;
+
+        span {
+            color: $colorcinco;
+        }
+
+    }
+
+    p {
+
+        color: $colorcinco;
+
+        font-size: 1rem;
+        line-height: 1.9;
+
+        max-width: 650px;
+
+        margin: auto;
+
+    }
+
+}
+
+
+/* ==========================================
+   BOTONES
+========================================== */
+
+.red-boton {
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 15px;
+
+    padding: 13px 22px;
+
+    min-height: 48px;
+
+    border-radius: 12px;
+
+    font-size: 0.9rem;
+    font-weight: 600;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+
+    span {
+        font-size: 1.2rem;
+        transition: transform 0.3s ease;
+    }
+
+    &:hover {
+
+        transform: translateY(-3px);
+
+        span {
+            transform: translateX(5px);
+        }
+
+    }
+
+    &--principal {
+
+        color: white;
+
+        background: linear-gradient(
+            135deg,
+            $colordos,
+            $colordies
+        );
+
+        border: 1px solid rgba($colorseis, 0.2);
+
+        box-shadow:
+            0 8px 25px rgba($fondo2, 0.4);
+
+        &:hover {
+
+            color: white;
+
+            background: linear-gradient(
+                135deg,
+                lighten($colordos, 5%),
+                lighten($colordies, 5%)
+            );
+
+            box-shadow:
+                0 12px 30px rgba($fondo2, 0.6);
+
+        }
+
+    }
+
+    &--secundario {
+
+        color: $colorseis;
+
+        border: 1px solid rgba($colorseis, 0.2);
+
+        background: rgba($colorseis, 0.03);
+
+        &:hover {
+
+            color: white;
+
+            background: rgba($colorseis, 0.09);
+
+            border-color: rgba($colorseis, 0.4);
+
+        }
+
+    }
+
+}
+
+
+/* ==========================================
+   HERO
+========================================== */
+
+.red-hero {
+
+    position: relative;
+
+    min-height: 580px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 75px 0;
+
+    background:
+        radial-gradient(
+            ellipse at 75% 40%,
+            rgba(121, 57, 57, 0.09),
+            transparent 45%
+        );
+
+    &__contenedor {
+
+        display: grid;
+
+        grid-template-columns: 1fr;
+
+        gap: 55px;
+
+        align-items: center;
+
+    }
+
+    &__contenido {
+
+        h1 {
+
+            max-width: 700px;
+
+            color: $colorseis;
+
+            font-size: clamp(2.7rem, 5vw, 4.8rem);
+
+            font-weight: 800;
+
+            line-height: 1.08;
+
+            letter-spacing: -0.04em;
+
+            margin-bottom: 25px;
+
+            span {
+
+                display: block;
+
+                color: $colorcinco;
+
+            }
+
+        }
+
+        > p {
+
+            max-width: 570px;
+
+            color: $colorcinco;
+
+            font-size: 1.05rem;
+
+            line-height: 1.9;
+
+            margin-bottom: 30px;
+
+        }
+
+    }
+
+    &__botones {
+
+        display: flex;
+
+        flex-wrap: wrap;
+
+        gap: 12px;
+
+    }
+
+    &__nota {
+
+        display: flex;
+
+        align-items: center;
+
+        gap: 12px;
+
+        margin-top: 35px;
+
+        p {
+
+            color: $colorcinco;
+
+            font-size: 0.82rem;
+
+            margin: 0;
+
+        }
+
+    }
+
+    &__visual {
+
+        position: relative;
+
+        min-height: 390px;
+
+        padding: 25px;
+
+        display: flex;
+
+        flex-direction: column;
+
+        justify-content: space-between;
+
+        background:
+            linear-gradient(
+                145deg,
+                rgba(44, 36, 36, 0.55),
+                rgba(10, 10, 10, 0.95)
+            );
+
+        border: 1px solid rgba($colorseis, 0.13);
+
+        border-radius: 25px;
+
+        box-shadow:
+            0 25px 70px rgba($fondo2, 0.55);
+
+        overflow: hidden;
+
+        &::before {
+
+            content: "";
+
+            position: absolute;
+
+            width: 300px;
+            height: 300px;
+
+            top: -100px;
+            right: -100px;
+
+            background: rgba($colorseis, 0.05);
+
+            filter: blur(50px);
+
+            border-radius: 50%;
+
+        }
+
+    }
+
+    &__encabezado {
+
+        position: relative;
+        z-index: 2;
+
+        display: flex;
+
+        justify-content: space-between;
+
+        gap: 10px;
+
+        color: $colorcinco;
+
+        font-size: 0.65rem;
+
+        font-weight: 700;
+
+        letter-spacing: 0.12rem;
+
+    }
+
+}
+
+
+/* ==========================================
+   PUNTO DE CONEXIÓN
+========================================== */
+
+.red-punto {
+
+    width: 8px;
+    height: 8px;
+
+    flex-shrink: 0;
+
+    background: $colorseis;
+
+    border-radius: 50%;
+
+    box-shadow: 0 0 12px rgba($colorseis, 0.6);
+
+}
+
+.red-visual__estado {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    color: $colorseis;
+
+    i {
+
+        width: 7px;
+        height: 7px;
+
+        background: #7a9b84;
+
+        border-radius: 50%;
+
+        box-shadow: 0 0 10px rgba(122, 155, 132, 0.6);
+
+    }
+
+}
+
+.red-diagrama {
+
+    position: relative;
+
+    z-index: 2;
+
+    width: 100%;
+
+    margin: 35px auto;
+
+}
+
+.red-nodo {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-height: 95px;
+
+    padding: 15px 8px;
+
+    background: rgba($colorseis, 0.04);
+
+    border: 1px solid rgba($colorseis, 0.15);
+
+    border-radius: 14px;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        border-color 0.3s ease;
+
+    &:hover {
+
+        transform: translateY(-5px);
+
+        background: rgba($colorseis, 0.09);
+
+        border-color: rgba($colorseis, 0.35);
+
+    }
+
+    strong {
+
+        color: $colorseis;
+
+        font-size: 0.75rem;
+
+        margin-top: 8px;
+
+    }
+
+    small {
+
+        color: $colorcinco;
+
+        font-size: 0.65rem;
+
+        margin-top: 5px;
+
+        text-align: center;
+
+    }
+
+    &__icono {
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: center;
+
+        width: 30px;
+        height: 30px;
+
+        border-radius: 8px;
+
+        color: $colorseis;
+
+        font-size: 0.7rem;
+
+        background: rgba($colorseis, 0.09);
+
+    }
+
+    &--central {
+
+        width: 65%;
+
+        min-height: 110px;
+
+        margin: auto;
+
+        background: linear-gradient(
+            135deg,
+            rgba(44, 36, 36, 0.8),
+            rgba(24, 0, 15, 0.7)
+        );
+
+        border-color: rgba($colorseis, 0.3);
+
+    }
+
+}
+
+.red-conexiones {
+
+    width: 65%;
+
+    height: 35px;
+
+    margin: auto;
+
+    display: flex;
+
+    justify-content: space-around;
+
+    border-top: 1px solid rgba($colorseis, 0.3);
+
+    .red-conexion {
+
+        width: 1px;
+        height: 35px;
+
+        background: rgba($colorseis, 0.3);
+
+    }
+
+}
+
+.red-dispositivos {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 8px;
+
+}
+
+.red-visual__pie {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 5px;
+
+    color: $colorcinco;
+
+    font-size: 0.58rem;
+
+    font-weight: 700;
+
+    letter-spacing: 0.08rem;
+
+    border-top: 1px solid rgba($colorseis, 0.1);
+
+    padding-top: 18px;
+
+}
+
+
+/* ==========================================
+   INTRODUCCIÓN
+========================================== */
+
+.red-introduccion {
+
+    padding: 100px 0;
+
+    border-top: 1px solid rgba($colorseis, 0.08);
+
+    &__contenedor {
+
+        display: grid;
+
+        grid-template-columns: 1fr;
+
+        gap: 45px;
+
+        align-items: center;
+
+    }
+
+    &__texto {
+
+        h2 {
+
+            color: $colorseis;
+
+            font-size: clamp(2.2rem, 4vw, 3.5rem);
+
+            line-height: 1.15;
+
+            margin-bottom: 25px;
+
+            span {
+
+                color: $colorcinco;
+
+            }
+
+        }
+
+        p {
+
+            color: $colorcinco;
+
+            font-size: 1rem;
+
+            line-height: 2;
+
+            margin-bottom: 18px;
+
+        }
+
+    }
+
+    &__destacado {
+
+        position: relative;
+
+        padding: 35px;
+
+        background: linear-gradient(
+            145deg,
+            rgba(44, 36, 36, 0.4),
+            rgba(10, 10, 10, 0.8)
+        );
+
+        border: 1px solid rgba($colorseis, 0.13);
+
+        border-radius: 20px;
+
+        overflow: hidden;
+
+        h3 {
+
+            color: $colorseis;
+
+            font-size: 1.6rem;
+
+            line-height: 1.4;
+
+            margin: 20px 0;
+
+        }
+
+        p {
+
+            color: $colorcinco;
+
+            line-height: 1.9;
+
+        }
+
+    }
+
+}
+
+.red-destacado__numero {
+
+    color: rgba($colorseis, 0.35);
+
+    font-size: 3.5rem;
+
+    font-weight: 800;
+
+}
+
+.red-destacado__linea {
+
+    height: 1px;
+
+    width: 100%;
+
+    margin: 25px 0;
+
+    background: linear-gradient(
+        90deg,
+        $colorseis,
+        transparent
+    );
+
+}
+
+.red-destacado__texto {
+
+    color: $colorcinco;
+
+    font-size: 0.65rem;
+
+    letter-spacing: 0.2rem;
+
+    font-weight: 700;
+
+}
+
+
+/* ==========================================
+   BENEFICIOS
+========================================== */
+
+.red-beneficios {
+
+    padding: 100px 0;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(15, 15, 15, 0.8),
+            rgba(0, 0, 0, 0.8)
+        );
+
+    border-top: 1px solid rgba($colorseis, 0.08);
+
+    &__grid {
+
+        display: grid;
+
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+
+    }
+
+}
+
+.red-tarjeta {
+
+    position: relative;
+
+    min-height: 290px;
+
+    padding: 30px;
+
+    background: linear-gradient(
+        145deg,
+        rgba(44, 36, 36, 0.3),
+        rgba(10, 10, 10, 0.8)
+    );
+
+    border: 1px solid rgba($colorseis, 0.12);
+
+    border-radius: 18px;
+
+    transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        box-shadow 0.35s ease;
+
+    overflow: hidden;
+
+    &:hover {
+
+        transform: translateY(-8px);
+
+        border-color: rgba($colorseis, 0.35);
+
+        box-shadow:
+            0 15px 35px rgba($fondo2, 0.5);
+
+    }
+
+    &__numero {
+
+        position: absolute;
+
+        top: 25px;
+        right: 25px;
+
+        color: rgba($colorseis, 0.35);
+
+        font-size: 0.8rem;
+
+        font-weight: 700;
+
+    }
+
+    &__icono {
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: center;
+
+        width: 48px;
+        height: 48px;
+
+        margin-bottom: 25px;
+
+        color: $colorseis;
+
+        background: rgba($colorseis, 0.08);
+
+        border: 1px solid rgba($colorseis, 0.15);
+
+        border-radius: 12px;
+
+        font-size: 0.8rem;
+
+        font-weight: 700;
+
+    }
+
+    h3 {
+
+        color: $colorseis;
+
+        font-size: 1.25rem;
+
+        margin-bottom: 15px;
+
+    }
+
+    p {
+
+        color: $colorcinco;
+
+        font-size: 0.9rem;
+
+        line-height: 1.9;
+
+        margin-bottom: 0;
+
+    }
+
+}
+
+
+/* ==========================================
+   SERVICIOS
+========================================== */
+
+.red-servicios {
+
+    padding: 100px 0;
+
+    &__grid {
+
+        display: grid;
+
+        grid-template-columns: 1fr;
+
+        gap: 15px;
+
+    }
+
+}
+
+.red-servicio {
+
+    padding: 30px;
+
+    min-height: 230px;
+
+    background: rgba($colorseis, 0.025);
+
+    border: 1px solid rgba($colorseis, 0.12);
+
+    border-radius: 17px;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        border-color 0.3s ease;
+
+    &:hover {
+
+        transform: translateY(-6px);
+
+        background: rgba($colorseis, 0.055);
+
+        border-color: rgba($colorseis, 0.3);
+
+        .red-servicio__simbolo {
+
+            transform: rotate(90deg);
+
+        }
+
+    }
+
+    &__cabecera {
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: space-between;
+
+        margin-bottom: 25px;
+
+        color: $colorcinco;
+
+        font-size: 0.8rem;
+
+    }
+
+    &__simbolo {
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: center;
+
+        width: 35px;
+        height: 35px;
+
+        border: 1px solid rgba($colorseis, 0.2);
+
+        border-radius: 50%;
+
+        color: $colorseis;
+
+        font-size: 1.2rem;
+
+        transition: transform 0.3s ease;
+
+    }
+
+    h3 {
+
+        color: $colorseis;
+
+        font-size: 1.2rem;
+
+        margin-bottom: 15px;
+
+    }
+
+    p {
+
+        color: $colorcinco;
+
+        font-size: 0.9rem;
+
+        line-height: 1.8;
+
+        margin-bottom: 0;
+
+    }
+
+}
+
+
+/* ==========================================
+   PROCESO DE TRABAJO
+========================================== */
+
+.red-proceso {
+
+    padding: 100px 0;
+
+    background: rgba($colorcuatro, 0.65);
+
+    border-top: 1px solid rgba($colorseis, 0.08);
+
+    &__timeline {
+
+        display: grid;
+
+        grid-template-columns: 1fr;
+
+        gap: 30px;
+
+    }
+
+}
+
+.red-paso {
+
+    position: relative;
+
+    padding: 25px;
+
+    border-left: 1px solid rgba($colorseis, 0.3);
+
+    &__numero {
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: center;
+
+        width: 45px;
+        height: 45px;
+
+        margin-bottom: 22px;
+
+        color: $colorseis;
+
+        background: rgba($colorseis, 0.08);
+
+        border: 1px solid rgba($colorseis, 0.2);
+
+        border-radius: 12px;
+
+        font-size: 0.85rem;
+
+        font-weight: 700;
+
+    }
+
+    h3 {
+
+        color: $colorseis;
+
+        font-size: 1.2rem;
+
+        margin-bottom: 12px;
+
+    }
+
+    p {
+
+        color: $colorcinco;
+
+        font-size: 0.9rem;
+
+        line-height: 1.8;
+
+        margin-bottom: 0;
+
+    }
+
+}
+
+
+/* ==========================================
+   CONTACTO
+========================================== */
+
+.red-contacto {
+
+    padding: 100px 0;
+
+    &__contenido {
+
+        position: relative;
+
+        padding: 65px 30px;
+
+        text-align: center;
+
+        background:
+            radial-gradient(
+                circle at center,
+                rgba(121, 57, 57, 0.15),
+                transparent 70%
+            ),
+            linear-gradient(
+                145deg,
+                rgba(44, 36, 36, 0.4),
+                rgba(10, 10, 10, 0.9)
+            );
+
+        border: 1px solid rgba($colorseis, 0.16);
+
+        border-radius: 25px;
+
+        h2 {
+
+            max-width: 750px;
+
+            margin: 0 auto 20px;
+
+            color: $colorseis;
+
+            font-size: clamp(2rem, 4vw, 3.3rem);
+
+            line-height: 1.2;
+
+            span {
+
+                color: $colorcinco;
+
+            }
+
+        }
+
+        p {
+
+            max-width: 650px;
+
+            margin: 0 auto 30px;
+
+            color: $colorcinco;
+
+            line-height: 1.9;
+
+        }
+
+    }
+
+}
+
+
+/* ==========================================
+   RESPONSIVE - TABLETS Y ESCRITORIO
+========================================== */
+
+@include red-desktop {
+
+    .red-hero {
+
+        &__contenedor {
+
+            grid-template-columns: 1.05fr 0.95fr;
+
+            gap: 55px;
+
+        }
+
+        &__visual {
+
+            min-height: 430px;
+
+        }
+
+    }
+
+
+    .red-introduccion {
+
+        &__contenedor {
+
+            grid-template-columns: 1.1fr 0.9fr;
+
+            gap: 70px;
+
+        }
+
+    }
+
+
+    .red-beneficios {
+
+        &__grid {
+
+            grid-template-columns: repeat(3, 1fr);
+
+        }
+
+    }
+
+
+    .red-servicios {
+
+        &__grid {
+
+            grid-template-columns: repeat(2, 1fr);
+
+        }
+
+    }
+
+
+    .red-proceso {
+
+        &__timeline {
+
+            grid-template-columns: repeat(4, 1fr);
+
+            gap: 15px;
+
+        }
+
+    }
+
+}
+
+
+/* ==========================================
+   RESPONSIVE - CELULARES
+========================================== */
+
+@media (max-width: 600px) {
+
+    .red-contenedor {
+
+        width: 92%;
+
+    }
+
+    .red-hero {
+
+        padding: 65px 0;
+
+        &__contenido {
+
+            h1 {
+
+                font-size: 2.6rem;
+
+            }
+
+        }
+
+        &__visual {
+
+            min-height: 350px;
+
+            padding: 18px;
+
+        }
+
+    }
+
+    .red-nodo {
+
+        min-height: 85px;
+
+        strong {
+
+            font-size: 0.65rem;
+
+        }
+
+        small {
+
+            font-size: 0.55rem;
+
+        }
+
+        &--central {
+
+            width: 80%;
+
+        }
+
+    }
+
+    .red-dispositivos {
+
+        gap: 5px;
+
+    }
+
+    .red-visual__pie {
+
+        font-size: 0.48rem;
+
+    }
+
+    .red-introduccion,
+    .red-beneficios,
+    .red-servicios,
+    .red-proceso,
+    .red-contacto {
+
+        padding: 70px 0;
+
+    }
+
+    .red-introduccion__destacado {
+
+        padding: 25px;
+
+    }
+
+    .red-tarjeta {
+
+        min-height: auto;
+
+    }
+
+    .red-contacto__contenido {
+
+        padding: 45px 20px;
+
+    }
+
+    .red-boton {
+
+        width: 100%;
+
+    }
+
+}

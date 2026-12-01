@@ -1,5 +1,7 @@
+
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
 
   <meta charset="UTF-8">
@@ -11,7 +13,7 @@
 
   <meta
     name="description"
-    content="The White Night Tech ofrece soluciones de desarrollo web, cableado de red y bases de datos."
+    content="The White Night Tech ofrece soluciones de desarrollo web, cableado de red y soporte técnico N1, incluyendo mantenimiento de equipos, software, sistemas operativos y asistencia remota."
   >
 
   <meta
@@ -22,7 +24,7 @@
   <!-- Logo que aparece en la pestaña del navegador -->
   <link
     rel="icon"
-    type="image/jpeg"
+    type="image/png"
     href="./img/L4.png"
   >
 
@@ -32,6 +34,7 @@
     href="./img/L4.png"
   >
 
+  <!-- Bootstrap -->
   <link
     href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css"
     rel="stylesheet"
@@ -39,6 +42,7 @@
     crossorigin="anonymous"
   >
 
+  <!-- Hoja de estilos principal -->
   <link rel="stylesheet" href="./css/styles.css">
 
   <title>The White Night Tech</title>
@@ -52,28 +56,34 @@
   ====================================== -->
 
   <header class="encabezado">
+
     <nav
       class="navbar navbar-expand-lg"
       aria-label="Navegación principal"
     >
+
       <div class="container-fluid encabezado__contenedor">
 
+        <!-- Marca -->
         <a
           class="encabezado__marca"
           href="./index.html"
           aria-label="Ir al inicio"
         >
+
           <img
             class="encabezado__logo"
             src="./img/L4.png"
-            alt="Logotipo de White Night Tech"
+            alt="Logotipo de The White Night Tech"
           >
 
           <span class="encabezado__nombre">
             The White Night Tech
           </span>
+
         </a>
 
+        <!-- Botón de navegación móvil -->
         <button
           class="navbar-toggler encabezado__boton"
           type="button"
@@ -83,16 +93,22 @@
           aria-expanded="false"
           aria-label="Abrir menú de navegación"
         >
+
           <span class="navbar-toggler-icon"></span>
+
         </button>
 
+        <!-- Menú principal -->
         <div
           class="collapse navbar-collapse encabezado__navegacion"
           id="navbarPrincipal"
         >
+
           <ul class="navbar-nav ms-auto encabezado__lista">
 
+            <!-- Inicio -->
             <li class="nav-item">
+
               <a
                 class="nav-link encabezado__enlace encabezado__enlace--activo"
                 href="./index.html"
@@ -100,9 +116,12 @@
               >
                 Inicio
               </a>
+
             </li>
 
+            <!-- Servicios -->
             <li class="nav-item dropdown">
+
               <a
                 class="nav-link dropdown-toggle encabezado__enlace"
                 href="#"
@@ -118,59 +137,78 @@
                 class="dropdown-menu encabezado__submenu"
                 aria-labelledby="menuServicios"
               >
+
                 <li>
+
                   <a
                     class="dropdown-item encabezado__submenu-enlace"
                     href="./html/Desarrollo.html"
                   >
                     Desarrollo web
                   </a>
+
                 </li>
 
                 <li>
+
                   <a
                     class="dropdown-item encabezado__submenu-enlace"
                     href="./html/Red.html"
                   >
                     Cableado de red
                   </a>
+
                 </li>
 
                 <li>
+
                   <a
                     class="dropdown-item encabezado__submenu-enlace"
-                    href="./html/BaseDatos.html"
+                    href="./html/Soporte.html"
                   >
-                    Bases de datos
+                    Soporte Técnico N1
                   </a>
+
                 </li>
+
               </ul>
+
             </li>
 
+            <!-- Nosotros -->
             <li class="nav-item">
+
               <a
                 class="nav-link encabezado__enlace"
                 href="./html/Nosotros.html"
               >
                 Nosotros
               </a>
+
             </li>
 
+            <!-- Contacto -->
             <li class="nav-item">
+
               <a
                 class="nav-link encabezado__enlace encabezado__enlace--contacto"
                 href="#contacto"
               >
                 Contacto
               </a>
+
             </li>
 
           </ul>
+
         </div>
 
       </div>
+
     </nav>
+
   </header>
+
 
   <!-- =====================================
        CONTENIDO PRINCIPAL
@@ -179,7 +217,10 @@
   <main class="pagina-inicio">
 
 
-    <!-- Portada -->
+    <!-- =====================================
+         PORTADA
+    ====================================== -->
+
     <section class="hero">
 
       <div class="hero__contenido">
@@ -194,8 +235,8 @@
 
         <p class="hero__descripcion">
           Ayudamos a empresas y emprendedores a mejorar su presencia
-          digital, organizar su información y construir una
-          infraestructura tecnológica confiable.
+          digital, construir una infraestructura tecnológica confiable
+          y mantener sus equipos funcionando correctamente.
         </p>
 
         <div class="hero__acciones">
@@ -204,6 +245,7 @@
             class="hero__boton hero__boton--principal"
             href="#servicios"
           >
+
             Ver servicios
 
             <svg
@@ -214,6 +256,7 @@
               viewBox="0 0 16 16"
               aria-hidden="true"
             >
+
               <path
                 fill-rule="evenodd"
                 d="M1 8a.5.5 0 0 1 .5-.5h11.793L9.146
@@ -222,7 +265,9 @@
                 1-.708-.708L13.293 8.5H1.5A.5.5
                 0 0 1 1 8"
               />
+
             </svg>
+
           </a>
 
           <a
@@ -234,16 +279,18 @@
 
         </div>
 
-
-
       </div>
 
       <div class="hero__decoracion" aria-hidden="true">
+
         <span class="hero__circulo hero__circulo--uno"></span>
+
         <span class="hero__circulo hero__circulo--dos"></span>
+
       </div>
 
     </section>
+
 
     <!-- =====================================
          SERVICIOS
@@ -273,7 +320,11 @@
 
       <div class="servicios__contenedor">
 
-        <!-- Cableado de red -->
+
+        <!-- =====================================
+             SERVICIO 1: CABLEADO DE RED
+        ====================================== -->
+
         <article class="servicio-card">
 
           <div class="servicio-card__numero">
@@ -281,10 +332,12 @@
           </div>
 
           <div class="servicio-card__icono">
+
             <img
               src="./img/redes.png"
               alt="Icono de cableado de red"
             >
+
           </div>
 
           <div class="servicio-card__contenido">
@@ -300,9 +353,19 @@
             </p>
 
             <ul class="servicio-card__lista">
-              <li>Organización del cableado</li>
-              <li>Conexiones estables</li>
-              <li>Mejor rendimiento de red</li>
+
+              <li>
+                Organización del cableado
+              </li>
+
+              <li>
+                Conexiones estables
+              </li>
+
+              <li>
+                Mejor rendimiento de red
+              </li>
+
             </ul>
 
           </div>
@@ -312,14 +375,20 @@
             href="./html/Red.html"
             aria-label="Conocer más sobre cableado de red"
           >
+
             Conocer más
 
             <span aria-hidden="true">→</span>
+
           </a>
 
         </article>
 
-        <!-- Desarrollo web -->
+
+        <!-- =====================================
+             SERVICIO 2: DESARROLLO WEB
+        ====================================== -->
+
         <article class="servicio-card servicio-card--destacado">
 
           <div class="servicio-card__insignia">
@@ -331,10 +400,12 @@
           </div>
 
           <div class="servicio-card__icono">
+
             <img
               src="./img/web.png"
               alt="Icono de desarrollo web"
             >
+
           </div>
 
           <div class="servicio-card__contenido">
@@ -349,9 +420,19 @@
             </p>
 
             <ul class="servicio-card__lista">
-              <li>Diseño personalizado</li>
-              <li>Adaptación para celulares</li>
-              <li>Interfaz moderna</li>
+
+              <li>
+                Diseño personalizado
+              </li>
+
+              <li>
+                Adaptación para celulares
+              </li>
+
+              <li>
+                Interfaz moderna
+              </li>
+
             </ul>
 
           </div>
@@ -361,14 +442,20 @@
             href="./html/Desarrollo.html"
             aria-label="Conocer más sobre desarrollo web"
           >
+
             Conocer más
 
             <span aria-hidden="true">→</span>
+
           </a>
 
         </article>
 
-        <!-- Bases de datos -->
+
+        <!-- =====================================
+             SERVICIO 3: SOPORTE TÉCNICO N1
+        ====================================== -->
+
         <article class="servicio-card">
 
           <div class="servicio-card__numero">
@@ -376,40 +463,75 @@
           </div>
 
           <div class="servicio-card__icono">
-            <img
+
+            <!-- Icono de soporte técnico -->
+           <img
               src="./img/relacional.png"
-              alt="Icono de bases de datos"
+              alt="Icono de Soporte tecnico"
             >
+
+              <path
+                d="M8 1a7 7 0 0 0-7 7v3a2 2 0
+                0 0 2 2h1a1 1 0 0 0 1-1V9a1 1
+                0 0 0-1-1H2a6 6 0 0 1 12 0h-2a1
+                1 0 0 0-1 1v3a1 1 0 0 0 1
+                1h1a2 2 0 0 0 2-2V8a7 7 0
+                0 0-7-7"
+              />
+
+              <path
+                d="M8 14a1 1 0 0 1-1-1h2a1 1
+                0 0 1-1 1"
+              />
+
+            </svg>
+
           </div>
 
           <div class="servicio-card__contenido">
 
             <h3 class="servicio-card__titulo">
-              Bases de datos
+              Soporte Técnico N1
             </h3>
 
             <p class="servicio-card__descripcion">
-              Diseñamos bases de datos que permiten almacenar,
-              consultar y administrar información de manera ordenada
-              y segura.
+              Brindamos atención inicial para resolver problemas
+              comunes de equipos de cómputo, programas, sistemas
+              operativos y herramientas tecnológicas.
             </p>
 
             <ul class="servicio-card__lista">
-              <li>Diseño relacional</li>
-              <li>Organización de información</li>
-              <li>Consultas rápidas y seguras</li>
+
+              <li>
+                Mantenimiento básico de cómputo
+              </li>
+
+              <li>
+                Instalación y configuración de software
+              </li>
+
+              <li>
+                Asistencia técnica remota
+              </li>
+
+              <li>
+                Soporte básico de bases de datos
+              </li>
+
             </ul>
 
           </div>
 
           <a
             class="servicio-card__enlace"
-            href="./html/BaseDatos.html"
-            aria-label="Conocer más sobre bases de datos"
+            href="./html/Soporte.html"
+            aria-label="Conocer más sobre soporte técnico N1"
           >
+
             Conocer más
 
             <span aria-hidden="true">→</span>
+
           </a>
 
         </article>
@@ -417,6 +539,7 @@
       </div>
 
     </section>
+
 
     <!-- =====================================
          POR QUÉ ELEGIRNOS
@@ -427,7 +550,7 @@
       <div class="beneficios__contenido">
 
         <span class="beneficios__etiqueta">
-          White Night Tech
+          The White Night Tech
         </span>
 
         <h2 class="beneficios__titulo">
@@ -443,9 +566,12 @@
 
       <div class="beneficios__lista">
 
+
+        <!-- Seguridad -->
         <article class="beneficio">
 
           <div class="beneficio__icono">
+
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width="24"
@@ -454,6 +580,7 @@
               viewBox="0 0 16 16"
               aria-hidden="true"
             >
+
               <path
                 d="M8 0c-.69 0-1.843.265-2.928.56C3.95.866
                 2.693 1.233 1.5 1.5 1.307 1.767 1.5
@@ -462,22 +589,32 @@
                 3-9-.193-.267-1.45-.634-2.572-.94C9.843
                 .265 8.69 0 8 0"
               />
+
             </svg>
+
           </div>
 
           <div>
-            <h3>Seguridad</h3>
+
+            <h3>
+              Seguridad
+            </h3>
+
             <p>
               Aplicamos buenas prácticas para proteger la información
               y reducir riesgos.
             </p>
+
           </div>
 
         </article>
 
+
+        <!-- Rapidez -->
         <article class="beneficio">
 
           <div class="beneficio__icono">
+
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width="24"
@@ -486,33 +623,45 @@
               viewBox="0 0 16 16"
               aria-hidden="true"
             >
+
               <path
                 d="M8 2.5a5.5 5.5 0 1 0 5.5 5.5A5.5
                 5.5 0 0 0 8 2.5M8 0a8 8 0
                 1 1 0 16A8 8 0 0 1 8 0"
               />
+
               <path
                 d="M7.5 4.5a.5.5 0 0 1 1
-                0v3.293l2.354 2.353a.5.5 0 0
-                1-.708.708l-2.5-2.5A.5.5 0 0
-                1 7.5 8z"
+                0v3.293l2.354 2.353a.5.5 0 
+                1-.708.708l-2.5-2.5A.5.5 0
+                0 1 7.5 8z"
               />
+
             </svg>
+
           </div>
 
           <div>
-            <h3>Rapidez</h3>
+
+            <h3>
+              Rapidez
+            </h3>
+
             <p>
               Optimizamos cada solución para obtener un funcionamiento
               estable y eficiente.
             </p>
+
           </div>
 
         </article>
 
+
+        <!-- Diseño adaptable -->
         <article class="beneficio">
 
           <div class="beneficio__icono">
+
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width="24"
@@ -521,24 +670,32 @@
               viewBox="0 0 16 16"
               aria-hidden="true"
             >
+
               <path
                 d="M6.5 1A1.5 1.5 0 0 0 5
                 2.5v11A1.5 1.5 0 0 0 6.5
                 15h3a1.5 1.5 0 0 0 1.5-1.5v-11A1.5
                 1.5 0 0 0 9.5 1zM6 2.5a.5.5
-                0 0 1 .5-.5h3a.5.5 0 0 1
-                .5.5v11a.5.5 0 0 1-.5.5h-3a.5.5
+                0 0 1 .5-.5h3a.5.5 0 0
+                1 .5.5v11a.5.5 0 0 1-.5.5h-3a.5.5
                 0 0 1-.5-.5z"
               />
+
             </svg>
+
           </div>
 
           <div>
-            <h3>Diseño adaptable</h3>
+
+            <h3>
+              Diseño adaptable
+            </h3>
+
             <p>
               Nuestras páginas funcionan correctamente en computadoras,
               tabletas y celulares.
             </p>
+
           </div>
 
         </article>
@@ -546,6 +703,7 @@
       </div>
 
     </section>
+
 
     <!-- =====================================
          CONTACTO
@@ -575,7 +733,11 @@
 
       <div class="contacto__contenedor">
 
-        <!-- Información -->
+
+        <!-- =====================================
+             INFORMACIÓN DE CONTACTO
+        ====================================== -->
+
         <div class="contacto__informacion">
 
           <div class="contacto__encabezado">
@@ -597,11 +759,15 @@
 
           <div class="contacto__datos">
 
+
+            <!-- Correo -->
             <a
               class="contacto-dato"
               href="mailto:andres@example.com"
             >
+
               <span class="contacto-dato__icono">
+
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   width="22"
@@ -610,11 +776,13 @@
                   viewBox="0 0 16 16"
                   aria-hidden="true"
                 >
+
                   <path
                     d="M.05 3.555A2 2 0 0 1 2
                     2h12a2 2 0 0 1 1.95 1.555L8
                     8.414z"
                   />
+
                   <path
                     d="M0 4.697v7.104l5.803-3.558zM6.761
                     8.83l-6.57 4.027A2 2 0 0 0
@@ -622,20 +790,34 @@
                     1.808-1.144l-6.57-4.027L8
                     9.586zm3.436-.586L16 11.801V4.697z"
                   />
+
                 </svg>
+
               </span>
 
               <span class="contacto-dato__contenido">
-                <small>Correo electrónico</small>
-                <strong>andres@example.com</strong>
+
+                <small>
+                  Correo electrónico
+                </small>
+
+                <strong>
+                  andres@example.com
+                </strong>
+
               </span>
+
             </a>
 
+
+            <!-- Teléfono -->
             <a
               class="contacto-dato"
               href="tel:+525542275376"
             >
+
               <span class="contacto-dato__icono">
+
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   width="22"
@@ -644,31 +826,46 @@
                   viewBox="0 0 16 16"
                   aria-hidden="true"
                 >
+
                   <path
                     fill-rule="evenodd"
                     d="M1.885.511a1.745 1.745 0 0 1
                     2.61.163L6.29 2.98c.329.423.445.974.315
-                    1.494l-.547 2.19a.68.68 0 0 0
-                    .178.643l2.457 2.457a.68.68 0 0 0
-                    .644.178l2.189-.547a1.75 1.75 0 0 1
-                    1.494.315l2.306 1.794c.829.645.905
+                    1.494l-.547 2.19a.68.68 0 0
+                    0 .178.643l2.457 2.457a.68.68 0 0
+                    0 .644.178l2.189-.547a1.75 1.75 0
+                    0 1 1.494.315l2.306 1.794c.829.645.905
                     1.87.163 2.611l-1.034 1.034c-.74.74-1.846
-                    1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42
-                    18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137
+                    1.065-2.877.702a18.6 18.6 0 0
+                    1-7.01-4.42 18.6 18.6 0 0
+                    1-4.42-7.009c-.362-1.03-.037-2.137
                     .703-2.877z"
                   />
+
                 </svg>
+
               </span>
 
               <span class="contacto-dato__contenido">
-                <small>Teléfono</small>
-                <strong>+52 55 4227 5376</strong>
+
+                <small>
+                  Teléfono
+                </small>
+
+                <strong>
+                  +52 55 4227 5376
+                </strong>
+
               </span>
+
             </a>
 
+
+            <!-- Ubicación -->
             <div class="contacto-dato">
 
               <span class="contacto-dato__icono">
+
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   width="22"
@@ -677,24 +874,36 @@
                   viewBox="0 0 16 16"
                   aria-hidden="true"
                 >
+
                   <path
                     d="M8 16s6-5.686 6-10A6 6
                     0 0 0 2 6c0 4.314 6 10
                     6 10m0-7a3 3 0 1 1
                     0-6 3 3 0 0 1 0 6"
                   />
+
                 </svg>
+
               </span>
 
               <span class="contacto-dato__contenido">
-                <small>Ubicación</small>
-                <strong>Ciudad de México, México</strong>
+
+                <small>
+                  Ubicación
+                </small>
+
+                <strong>
+                  Ciudad de México, México
+                </strong>
+
               </span>
 
             </div>
 
           </div>
 
+
+          <!-- WhatsApp -->
           <a
             class="contacto__whatsapp"
             href="https://api.whatsapp.com/send?phone=525542275376"
@@ -706,7 +915,11 @@
 
         </div>
 
-        <!-- Formulario -->
+
+        <!-- =====================================
+             FORMULARIO
+        ====================================== -->
+
         <div class="contacto__formulario">
 
           <form
@@ -717,7 +930,10 @@
 
             <div class="form-contacto__fila">
 
+
+              <!-- Nombre -->
               <div class="form-contacto__grupo">
+
                 <label for="nombre">
                   Nombre
                 </label>
@@ -730,9 +946,13 @@
                   autocomplete="name"
                   required
                 >
+
               </div>
 
+
+              <!-- Teléfono -->
               <div class="form-contacto__grupo">
+
                 <label for="telefono">
                   Teléfono
                 </label>
@@ -744,11 +964,15 @@
                   placeholder="+52 55 0000 0000"
                   autocomplete="tel"
                 >
+
               </div>
 
             </div>
 
+
+            <!-- Correo -->
             <div class="form-contacto__grupo">
+
               <label for="correo">
                 Correo electrónico
               </label>
@@ -761,9 +985,13 @@
                 autocomplete="email"
                 required
               >
+
             </div>
 
+
+            <!-- Servicio -->
             <div class="form-contacto__grupo">
+
               <label for="servicio">
                 Servicio de interés
               </label>
@@ -773,6 +1001,7 @@
                 name="servicio"
                 required
               >
+
                 <option value="" selected disabled>
                   Selecciona un servicio
                 </option>
@@ -785,13 +1014,18 @@
                   Cableado de red
                 </option>
 
-                <option value="base-datos">
-                  Bases de datos
+                <option value="soporte-tecnico-n1">
+                  Soporte Técnico N1
                 </option>
+
               </select>
+
             </div>
 
+
+            <!-- Mensaje -->
             <div class="form-contacto__grupo">
+
               <label for="mensaje">
                 Mensaje
               </label>
@@ -800,15 +1034,19 @@
                 id="mensaje"
                 name="mensaje"
                 rows="6"
-                placeholder="Describe brevemente tu proyecto"
+                placeholder="Describe brevemente tu proyecto o problema técnico"
                 required
               ></textarea>
+
             </div>
 
+
+            <!-- Botón -->
             <button
               class="form-contacto__boton"
               type="submit"
             >
+
               Enviar mensaje
 
               <svg
@@ -819,8 +1057,9 @@
                 viewBox="0 0 16 16"
                 aria-hidden="true"
               >
+
                 <path
-                  d="M15.854.146a.5.5 0 0
+                  d="M15.854.146a.5.5 0 
                   1 .11.54l-5.819 14.547a.75.75
                   0 0 1-1.329.124l-3.178-4.995L.643
                   7.184a.75.75 0 0 1
@@ -830,7 +1069,9 @@
                   2.576zm6.787-8.201L1.591
                   6.602l4.339 2.76z"
                 />
+
               </svg>
+
             </button>
 
           </form>
@@ -843,185 +1084,228 @@
 
   </main>
 
+
   <!-- =====================================
        PIE DE PÁGINA
   ====================================== -->
 
   <footer class="pie-pagina">
 
-  <div class="pie-pagina__contenedor">
+    <div class="pie-pagina__contenedor">
 
-    <!-- Información de la empresa -->
-    <div class="pie-pagina__marca">
 
-      <a
-        class="pie-pagina__logo-enlace"
-        href="./index.html"
-        aria-label="Ir al inicio de White Night Tech"
-      >
-        <img
-          class="pie-pagina__logo"
-          src="./img/L4.png"
-          alt="Logotipo de White Night Tech"
+      <!-- Información de la empresa -->
+      <div class="pie-pagina__marca">
+
+        <a
+          class="pie-pagina__logo-enlace"
+          href="./index.html"
+          aria-label="Ir al inicio de The White Night Tech"
         >
-      </a>
 
-      <div class="pie-pagina__marca-texto">
-        <h2>The White Night Tech</h2>
+          <img
+            class="pie-pagina__logo"
+            src="./img/L4.png"
+            alt="Logotipo de The White Night Tech"
+          >
 
-        <p>
-          Soluciones digitales, redes y bases de datos adaptadas
-          a las necesidades de cada proyecto.
-        </p>
+        </a>
+
+        <div class="pie-pagina__marca-texto">
+
+          <h2>
+            The White Night Tech
+          </h2>
+
+          <p>
+            Soluciones digitales, redes y soporte técnico
+            adaptados a las necesidades de cada proyecto.
+          </p>
+
+        </div>
+
       </div>
 
-    </div>
 
-    <!-- Enlaces rápidos -->
-    <div class="pie-pagina__seccion">
+      <!-- Enlaces rápidos -->
+      <div class="pie-pagina__seccion">
 
-      <h3>Enlaces</h3>
+        <h3>
+          Enlaces
+        </h3>
 
-      <nav aria-label="Navegación del pie de página">
+        <nav aria-label="Navegación del pie de página">
+
+          <ul class="pie-pagina__lista">
+
+            <li>
+              <a href="./index.html">
+                Inicio
+              </a>
+            </li>
+
+            <li>
+              <a href="#servicios">
+                Servicios
+              </a>
+            </li>
+
+            <li>
+              <a href="./html/Nosotros.html">
+                Nosotros
+              </a>
+            </li>
+
+            <li>
+              <a href="#contacto">
+                Contacto
+              </a>
+            </li>
+
+          </ul>
+
+        </nav>
+
+      </div>
+
+
+      <!-- Servicios -->
+      <div class="pie-pagina__seccion">
+
+        <h3>
+          Servicios
+        </h3>
+
         <ul class="pie-pagina__lista">
 
           <li>
-            <a href="./index.html">
-              Inicio
+            <a href="./html/Desarrollo.html">
+              Desarrollo web
             </a>
           </li>
 
           <li>
-            <a href="#servicios">
-              Servicios
+            <a href="./html/Red.html">
+              Cableado de red
             </a>
           </li>
 
           <li>
-            <a href="./html/Nosotros.html">
-              Nosotros
-            </a>
-          </li>
-
-          <li>
-            <a href="#contacto">
-              Contacto
+            <a href="./html/Soporte.html">
+              Soporte Técnico N1
             </a>
           </li>
 
         </ul>
-      </nav>
 
-    </div>
+      </div>
 
-    <!-- Servicios -->
-    <div class="pie-pagina__seccion">
 
-      <h3>Servicios</h3>
+      <!-- Redes sociales -->
+      <div class="pie-pagina__seccion pie-pagina__redes">
 
-      <ul class="pie-pagina__lista">
+        <h3>
+          Síguenos
+        </h3>
 
-        <li>
-          <a href="./html/Desarrollo.html">
-            Desarrollo web
-          </a>
-        </li>
+        <p>
+          Conoce nuestros proyectos y comunícate con nosotros.
+        </p>
 
-        <li>
-          <a href="./html/Red.html">
-            Cableado de red
-          </a>
-        </li>
+        <div class="pie-pagina__sociales">
 
-        <li>
-          <a href="./html/BaseDatos.html">
-            Bases de datos
-          </a>
-        </li>
 
-      </ul>
-
-    </div>
-
-    <!-- Redes sociales -->
-    <div class="pie-pagina__seccion pie-pagina__redes">
-
-      <h3>Síguenos</h3>
-
-      <p>
-        Conoce nuestros proyectos y comunícate con nosotros.
-      </p>
-
-      <div class="pie-pagina__sociales">
-
-        <a
-          class="pie-pagina__social"
-          href="https://github.com/AndresMGC28"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Visitar perfil de GitHub"
-        >
-          <img
-            src="./img/g.png"
-            alt=""
+          <!-- GitHub -->
+          <a
+            class="pie-pagina__social"
+            href="https://github.com/AndresMGC28"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Visitar perfil de GitHub"
           >
 
-          <span>GitHub</span>
-        </a>
+            <img
+              src="./img/g.png"
+              alt=""
+            >
 
-        <a
-          class="pie-pagina__social"
-          href="https://api.whatsapp.com/send?phone=525542275376"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Contactar por WhatsApp"
-        >
-          <img
-            src="./img/wh1.png"
-            alt=""
+            <span>
+              GitHub
+            </span>
+
+          </a>
+
+
+          <!-- WhatsApp -->
+          <a
+            class="pie-pagina__social"
+            href="https://api.whatsapp.com/send?phone=525542275376"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Contactar por WhatsApp"
           >
 
-          <span>WhatsApp</span>
-        </a>
+            <img
+              src="./img/wh1.png"
+              alt=""
+            >
+
+            <span>
+              WhatsApp
+            </span>
+
+          </a>
+
+        </div>
 
       </div>
 
     </div>
 
-  </div>
 
-  <!-- Parte inferior -->
-  <div class="pie-pagina__inferior">
+    <!-- Parte inferior -->
+    <div class="pie-pagina__inferior">
 
-    <p>
-      © 2026 White Night Tech. Todos los derechos reservados.
-    </p>
+      <p>
+        © 2026 The White Night Tech. Todos los derechos reservados.
+      </p>
 
-    <p>
-      Diseñado por Andrés García
-    </p>
+      <p>
+        Diseñado por Andrés García
+      </p>
 
-  </div>
+    </div>
 
-</footer>
+  </footer>
 
-<!-- Botón flotante de WhatsApp -->
-<a
-  class="whatsapp-flotante"
-  href="https://api.whatsapp.com/send?phone=525542275376"
-  target="_blank"
-  rel="noopener noreferrer"
-  aria-label="Contactar por WhatsApp"
->
-  <img
-    src="./img/wh1.png"
-    alt=""
+
+  <!-- =====================================
+       BOTÓN FLOTANTE DE WHATSAPP
+  ====================================== -->
+
+  <a
+    class="whatsapp-flotante"
+    href="https://api.whatsapp.com/send?phone=525542275376"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contactar por WhatsApp"
   >
 
-  <span class="whatsapp-flotante__texto">
-    WhatsApp
-  </span>
-</a>
+    <img
+      src="./img/wh1.png"
+      alt=""
+    >
+
+    <span class="whatsapp-flotante__texto">
+      WhatsApp
+    </span>
+
+  </a>
+
+
+  <!-- =====================================
+       BOOTSTRAP JAVASCRIPT
+  ====================================== -->
 
   <script
     src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js"
@@ -1030,4 +1314,5 @@
   ></script>
 
 </body>
+
 </html>

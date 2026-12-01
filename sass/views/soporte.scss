@@ -1,0 +1,728 @@
+
+@mixin soporte-escritorio {
+    @media (min-width: $media-uno) {
+        @content;
+    }
+}
+
+@mixin soporte-tablet {
+    @media (min-width: $media-dos) {
+        @content;
+    }
+}
+
+// ==========================================
+// VARIABLES LOCALES
+// ==========================================
+
+$soporte-fondo: #080b0a;
+$soporte-panel: #101715;
+$soporte-panel-hover: #151e1b;
+$soporte-acento: #8da99d;
+$soporte-borde: rgba(192, 192, 192, 0.12);
+$soporte-texto: #f0f3f1;
+$soporte-texto-secundario: #a4ada8;
+
+
+// ==========================================
+// ANIMACIONES
+// ==========================================
+
+@keyframes soporte-aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes soporte-pulso {
+    0% {
+        box-shadow: 0 0 0 0 rgba(141, 169, 157, 0.18);
+    }
+
+    70% {
+        box-shadow: 0 0 0 18px rgba(141, 169, 157, 0);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(141, 169, 157, 0);
+    }
+}
+
+
+// ==========================================
+// BASE
+// ==========================================
+
+.pagina-soporte {
+    background: $soporte-fondo;
+    color: $soporte-texto;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+
+    main {
+        width: 100%;
+    }
+
+    a {
+        text-decoration: none;
+    }
+
+    * {
+        box-sizing: border-box;
+    }
+}
+
+
+// ==========================================
+// CONTENEDOR GENERAL
+// ==========================================
+
+.soporte {
+    width: 100%;
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 20px 16px;
+
+    @include soporte-escritorio {
+        padding: 35px 55px;
+    }
+}
+
+
+// ==========================================
+// PORTADA
+// ==========================================
+
+.soporte__hero {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 450px;
+    padding: 35px 25px;
+    margin-bottom: 70px;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 85% 20%,
+            rgba(141, 169, 157, 0.15),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #14201c,
+            #080b0a 65%
+        );
+
+    border: 1px solid $soporte-borde;
+    border-radius: 24px;
+
+    animation: soporte-aparecer 0.8s ease both;
+
+    @include soporte-escritorio {
+        min-height: 540px;
+        padding: 70px;
+        border-radius: 30px;
+    }
+}
+
+.soporte__hero-contenido {
+    position: relative;
+    z-index: 2;
+    max-width: 750px;
+
+    h1 {
+        margin: 20px 0;
+        color: $soporte-texto;
+        font-size: clamp(2.5rem, 6vw, 5.5rem);
+        font-weight: 800;
+        line-height: 1.05;
+        letter-spacing: -0.04em;
+
+        span {
+            display: block;
+            color: $soporte-acento;
+        }
+    }
+
+    p {
+        max-width: 650px;
+        margin-bottom: 30px;
+        color: $soporte-texto-secundario;
+        font-size: 1rem;
+        line-height: 1.8;
+
+        @include soporte-escritorio {
+            font-size: 1.15rem;
+        }
+    }
+}
+
+.soporte__etiqueta {
+    display: inline-block;
+    color: $soporte-acento;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+}
+
+
+// ==========================================
+// DECORACIÓN DE PORTADA
+// ==========================================
+
+.soporte__hero-decoracion {
+    position: absolute;
+    top: 50%;
+    right: -90px;
+    display: none;
+    width: 420px;
+    height: 420px;
+    transform: translateY(-50%);
+
+    @include soporte-escritorio {
+        display: block;
+    }
+}
+
+.soporte__circulo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+
+    border: 1px solid rgba(141, 169, 157, 0.2);
+    border-radius: 50%;
+
+    box-shadow:
+        inset 0 0 80px rgba(141, 169, 157, 0.04),
+        0 0 80px rgba(141, 169, 157, 0.04);
+
+    animation: soporte-pulso 4s infinite;
+
+    &::before,
+    &::after {
+        content: "";
+        position: absolute;
+        border: 1px solid rgba(141, 169, 157, 0.15);
+        border-radius: 50%;
+    }
+
+    &::before {
+        inset: 35px;
+    }
+
+    &::after {
+        inset: 75px;
+    }
+
+    span {
+        color: rgba(141, 169, 157, 0.4);
+        font-size: 7rem;
+        font-weight: 800;
+        letter-spacing: -0.08em;
+    }
+}
+
+
+// ==========================================
+// BOTONES
+// ==========================================
+
+.soporte__boton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    min-height: 50px;
+    padding: 13px 22px;
+
+    color: #08100d;
+    background: $soporte-acento;
+
+    font-size: 0.95rem;
+    font-weight: 700;
+
+    border: 1px solid transparent;
+    border-radius: 12px;
+
+    transition:
+        background-color 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+
+    span {
+        font-size: 1.3rem;
+        transition: transform 0.3s ease;
+    }
+
+    &:hover {
+        color: #08100d;
+        background: lighten($soporte-acento, 8%);
+        transform: translateY(-3px);
+        box-shadow: 0 12px 30px rgba(141, 169, 157, 0.15);
+
+        span {
+            transform: translateX(5px);
+        }
+    }
+
+    &:focus-visible {
+        outline: 3px solid $soporte-texto;
+        outline-offset: 4px;
+    }
+}
+
+
+// ==========================================
+// INTRODUCCIÓN
+// ==========================================
+
+.soporte__introduccion {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+    margin: 70px 0;
+
+    @include soporte-escritorio {
+        grid-template-columns: 1fr 1fr;
+        gap: 70px;
+        align-items: center;
+        margin: 100px 0;
+    }
+}
+
+.soporte__introduccion-titulo {
+    h2 {
+        margin-top: 20px;
+        color: $soporte-texto;
+        font-size: clamp(2rem, 4vw, 3.4rem);
+        font-weight: 700;
+        line-height: 1.2;
+
+        span {
+            color: $soporte-acento;
+        }
+    }
+}
+
+.soporte__numero {
+    color: $soporte-acento;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+}
+
+.soporte__introduccion-texto {
+    padding-left: 20px;
+    border-left: 2px solid rgba(141, 169, 157, 0.3);
+
+    p {
+        color: $soporte-texto-secundario;
+        font-size: 1rem;
+        line-height: 1.9;
+
+        &:last-child {
+            margin-bottom: 0;
+        }
+    }
+}
+
+
+// ==========================================
+// ENCABEZADO DE SERVICIOS
+// ==========================================
+
+.soporte__servicios {
+    margin: 90px 0;
+}
+
+.soporte__encabezado-seccion {
+    max-width: 800px;
+    margin: 0 auto 45px;
+    text-align: center;
+
+    h2 {
+        margin: 20px 0;
+        color: $soporte-texto;
+        font-size: clamp(2rem, 4vw, 3.5rem);
+        font-weight: 800;
+        line-height: 1.2;
+
+        span {
+            display: block;
+            color: $soporte-acento;
+        }
+    }
+
+    p {
+        color: $soporte-texto-secundario;
+        font-size: 1rem;
+        line-height: 1.8;
+    }
+}
+
+
+// ==========================================
+// TARJETAS DE SERVICIOS
+// ==========================================
+
+.soporte__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+
+    @include soporte-tablet {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @include soporte-escritorio {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 25px;
+    }
+}
+
+.soporte__tarjeta {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+    padding: 28px 24px;
+
+    background: linear-gradient(
+        145deg,
+        $soporte-panel,
+        #0b0f0d
+    );
+
+    border: 1px solid $soporte-borde;
+    border-radius: 20px;
+
+    transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        background-color 0.35s ease,
+        box-shadow 0.35s ease;
+
+    animation: soporte-aparecer 0.7s ease both;
+
+    @include soporte-escritorio {
+        padding: 35px 30px;
+    }
+
+    &:hover {
+        transform: translateY(-8px);
+        border-color: rgba(141, 169, 157, 0.35);
+
+        background: linear-gradient(
+            145deg,
+            $soporte-panel-hover,
+            #0b0f0d
+        );
+
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+    }
+
+    h3 {
+        margin: 22px 0 15px;
+        color: $soporte-texto;
+        font-size: 1.35rem;
+        font-weight: 700;
+        line-height: 1.4;
+    }
+
+    p {
+        color: $soporte-texto-secundario;
+        font-size: 0.95rem;
+        line-height: 1.8;
+    }
+
+    ul {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+
+        padding: 20px 0 0;
+        margin: auto 0 0;
+
+        list-style: none;
+        border-top: 1px solid $soporte-borde;
+    }
+
+    li {
+        position: relative;
+        padding-left: 20px;
+
+        color: $soporte-texto-secundario;
+        font-size: 0.9rem;
+        line-height: 1.6;
+
+        &::before {
+            content: "";
+            position: absolute;
+            top: 0.65em;
+            left: 0;
+
+            width: 6px;
+            height: 6px;
+
+            background: $soporte-acento;
+            border-radius: 50%;
+        }
+    }
+}
+
+.soporte__tarjeta-icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 58px;
+    height: 58px;
+
+    color: $soporte-acento;
+    background: rgba(141, 169, 157, 0.08);
+
+    border: 1px solid rgba(141, 169, 157, 0.15);
+    border-radius: 16px;
+
+    svg {
+        width: 30px;
+        height: 30px;
+    }
+}
+
+.soporte__tarjeta-numero {
+    margin-top: 25px;
+
+    color: $soporte-acento;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+}
+
+
+// ==========================================
+// BENEFICIOS
+// ==========================================
+
+.soporte__beneficios {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 35px;
+
+    padding: 35px 25px;
+    margin: 90px 0;
+
+    background: linear-gradient(
+        135deg,
+        #121a16,
+        #080b0a
+    );
+
+    border: 1px solid $soporte-borde;
+    border-radius: 24px;
+
+    @include soporte-escritorio {
+        grid-template-columns: 1fr 1fr;
+        gap: 70px;
+        align-items: center;
+        padding: 60px;
+    }
+}
+
+.soporte__beneficios-contenido {
+    h2 {
+        margin: 20px 0;
+        color: $soporte-texto;
+        font-size: clamp(2rem, 4vw, 3rem);
+        font-weight: 800;
+        line-height: 1.2;
+
+        span {
+            display: block;
+            color: $soporte-acento;
+        }
+    }
+
+    p {
+        color: $soporte-texto-secundario;
+        font-size: 1rem;
+        line-height: 1.8;
+    }
+}
+
+.soporte__beneficios-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.soporte__beneficio {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    padding: 17px 20px;
+
+    background: rgba(192, 192, 192, 0.025);
+    border: 1px solid $soporte-borde;
+    border-radius: 12px;
+
+    transition:
+        background-color 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease;
+
+    &:hover {
+        background: rgba(141, 169, 157, 0.07);
+        border-color: rgba(141, 169, 157, 0.25);
+        transform: translateX(5px);
+    }
+
+    span {
+        color: $soporte-acento;
+        font-size: 0.8rem;
+        font-weight: 700;
+    }
+
+    p {
+        margin: 0;
+        color: $soporte-texto;
+        font-size: 0.95rem;
+        font-weight: 500;
+    }
+}
+
+
+// ==========================================
+// CONTACTO FINAL
+// ==========================================
+
+.soporte__contacto {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+
+    padding: 35px 25px;
+    margin: 90px 0 50px;
+
+    background: $soporte-panel;
+    border: 1px solid $soporte-borde;
+    border-radius: 22px;
+
+    @include soporte-escritorio {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        padding: 45px 55px;
+    }
+
+    h2 {
+        margin: 18px 0;
+        color: $soporte-texto;
+        font-size: clamp(1.8rem, 3vw, 2.7rem);
+        font-weight: 800;
+        line-height: 1.2;
+
+        span {
+            display: block;
+            color: $soporte-acento;
+        }
+    }
+
+    p {
+        max-width: 600px;
+        margin-bottom: 0;
+        color: $soporte-texto-secundario;
+        font-size: 0.95rem;
+        line-height: 1.8;
+    }
+
+    .soporte__boton {
+        flex-shrink: 0;
+    }
+}
+
+
+// ==========================================
+// RESPONSIVE MÓVIL
+// ==========================================
+
+@media (max-width: 480px) {
+    .soporte {
+        padding: 15px 12px;
+    }
+
+    .soporte__hero {
+        min-height: 400px;
+        padding: 28px 20px;
+        border-radius: 18px;
+    }
+
+    .soporte__hero-contenido {
+        h1 {
+            font-size: 2.6rem;
+        }
+
+        p {
+            font-size: 0.95rem;
+        }
+    }
+
+    .soporte__introduccion {
+        margin: 55px 0;
+    }
+
+    .soporte__servicios {
+        margin: 60px 0;
+    }
+
+    .soporte__tarjeta {
+        padding: 25px 20px;
+    }
+
+    .soporte__beneficios {
+        padding: 25px 18px;
+        margin: 60px 0;
+        border-radius: 18px;
+    }
+
+    .soporte__contacto {
+        padding: 28px 20px;
+        margin: 60px 0 30px;
+        border-radius: 18px;
+
+        .soporte__boton {
+            width: 100%;
+        }
+    }
+}
+
+
+// ==========================================
+// ACCESIBILIDAD
+// ==========================================
+
+@media (prefers-reduced-motion: reduce) {
+    .pagina-soporte *,
+    .pagina-soporte *::before,
+    .pagina-soporte *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
