@@ -1,490 +1,1143 @@
 
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="author" content="The White Night Tech">
-    <meta name="description" content="The White Night Tech ofrece servicios de soporte técnico N1, mantenimiento preventivo, instalación de software y asistencia remota.">
+  <meta charset="UTF-8">
 
-    <link rel="icon" type="image/jpeg" href="../img/L4.jpg">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Bootstrap -->
-    <link
-        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css"
-        rel="stylesheet"
-        integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7"
-        crossorigin="anonymous"
-    >
+  <meta
+    name="description"
+    content="The White Night Tech ofrece soporte técnico N1, mantenimiento de equipos, instalación de software, asistencia remota y soluciones para bases de datos."
+  >
 
-    <!-- Estilos generales compartidos -->
-    <link rel="stylesheet" href="../css/styles.css">
+  <meta name="theme-color" content="#080d0b">
 
-    <title>Soporte Técnico N1 | The White Night Tech</title>
+  <link
+    rel="icon"
+    type="image/png"
+    href="../img/L4.png"
+  >
+
+  <link
+    rel="apple-touch-icon"
+    href="../img/L4.png"
+  >
+
+  <!-- Bootstrap -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7"
+    crossorigin="anonymous"
+  >
+
+  <!-- Estilos generales -->
+  <link rel="stylesheet" href="../css/styles.css">
+
+  <!-- Estilos propios de Soporte Técnico -->
+  <link rel="stylesheet" href="../css/Soporte.css">
+
+  <title>Soporte Técnico N1 | The White Night Tech</title>
+
 </head>
 
 <body class="pagina-soporte">
 
-    <!-- HEADER COMPARTIDO -->
-    <header class="encabezado">
-        <nav class="navbar navbar-expand-lg">
-            <div class="container-fluid encabezado__contenedor">
-
-                <a href="../index.html" class="encabezado__marca">
-                    <img
-                        src="../img/L4.jpg"
-                        alt="Logotipo de The White Night Tech"
-                        class="encabezado__logo"
-                    >
-
-                    <span class="encabezado__nombre">
-                        The White Night Tech
-                    </span>
-                </a>
-
-                <button
-                    class="navbar-toggler encabezado__boton"
-                    type="button"
-                    data-bs-toggle="collapse"
-                    data-bs-target="#navbarNav"
-                    aria-controls="navbarNav"
-                    aria-expanded="false"
-                    aria-label="Abrir menú de navegación"
-                >
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-
-                <div
-                    class="collapse navbar-collapse encabezado__navegacion"
-                    id="navbarNav"
-                >
-                    <ul class="navbar-nav encabezado__lista">
-
-                        <li class="nav-item">
-                            <a
-                                class="nav-link encabezado__enlace"
-                                href="../index.html"
-                            >
-                                Inicio
-                            </a>
-                        </li>
-
-                        <li class="nav-item dropdown">
-                            <a
-                                class="nav-link dropdown-toggle encabezado__enlace encabezado__enlace--activo"
-                                href="#"
-                                role="button"
-                                data-bs-toggle="dropdown"
-                                aria-expanded="false"
-                            >
-                                Servicios
-                            </a>
-
-                            <ul class="dropdown-menu encabezado__submenu">
-
-                                <li>
-                                    <a
-                                        class="dropdown-item encabezado__submenu-enlace"
-                                        href="../html/Desarrollo.html"
-                                    >
-                                        Desarrollo Web
-                                    </a>
-                                </li>
-
-                                <li>
-                                    <a
-                                        class="dropdown-item encabezado__submenu-enlace"
-                                        href="../html/Red.html"
-                                    >
-                                        Cableado de Red
-                                    </a>
-                                </li>
-
-                                <li>
-                                    <a
-                                        class="dropdown-item encabezado__submenu-enlace"
-                                        href="../html/Soporte.html"
-                                        aria-current="page"
-                                    >
-                                        Soporte Técnico N1
-                                    </a>
-                                </li>
-
-                            </ul>
-                        </li>
-
-                        <li class="nav-item">
-                            <a
-                                class="nav-link encabezado__enlace"
-                                href="../html/Nosotros.html"
-                            >
-                                Nosotros
-                            </a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a
-                                class="nav-link encabezado__enlace encabezado__enlace--contacto"
-                                href="../index.html#con"
-                            >
-                                Contacto
-                            </a>
-                        </li>
-
-                    </ul>
-                </div>
-            </div>
-        </nav>
-    </header>
-
-    <!-- CONTENIDO PRINCIPAL -->
-    <main class="soporte">
-
-        <!-- PORTADA -->
-        <section class="soporte__hero">
-
-            <div class="soporte__hero-contenido">
-
-                <span class="soporte__etiqueta">
-                    SOLUCIONES TECNOLÓGICAS
-                </span>
-
-                <h1>
-                    Soporte Técnico
-                    <span>N1</span>
-                </h1>
-
-                <p>
-                    Mantén tus equipos funcionando correctamente con
-                    asistencia técnica, mantenimiento preventivo y
-                    soluciones confiables para los problemas cotidianos
-                    de tu infraestructura informática.
-                </p>
-
-                <a href="#servicios" class="soporte__boton">
-                    Conoce nuestros servicios
-                    <span aria-hidden="true">→</span>
-                </a>
-
-            </div>
-
-            <div class="soporte__hero-decoracion">
-                <div class="soporte__circulo">
-                    <span>IT</span>
-                </div>
-            </div>
-
-        </section>
-
-        <!-- INTRODUCCIÓN -->
-        <section class="soporte__introduccion">
-
-            <div class="soporte__introduccion-titulo">
-                <span class="soporte__numero">01</span>
-
-                <h2>
-                    Tecnología funcionando,
-                    <span>negocio avanzando.</span>
-                </h2>
-            </div>
-
-            <div class="soporte__introduccion-texto">
-                <p>
-                    El soporte técnico de nivel 1 es el primer punto
-                    de atención ante problemas relacionados con
-                    computadoras, programas y sistemas operativos.
-                </p>
-
-                <p>
-                    En The White Night Tech ayudamos a mantener
-                    tus equipos en condiciones óptimas mediante
-                    revisiones, configuraciones y asistencia técnica
-                    para resolver incidencias comunes.
-                </p>
-            </div>
-
-        </section>
-
-        <!-- SERVICIOS -->
-        <section class="soporte__servicios" id="servicios">
-
-            <div class="soporte__encabezado-seccion">
-
-                <span class="soporte__etiqueta">
-                    NUESTROS SERVICIOS
-                </span>
-
-                <h2>
-                    Soluciones para tu
-                    <span>infraestructura informática</span>
-                </h2>
-
-                <p>
-                    Atención técnica enfocada en el funcionamiento,
-                    mantenimiento y configuración de tus equipos.
-                </p>
-
-            </div>
-
-            <div class="soporte__grid">
-
-                <!-- MANTENIMIENTO -->
-                <article class="soporte__tarjeta">
-
-                    <div class="soporte__tarjeta-icono">
-                        <svg
-                            xmlns="http://www.w3.org/2000/svg"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="1.5"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                            aria-hidden="true"
-                        >
-                            <rect x="3" y="4" width="18" height="13" rx="2"/>
-                            <path d="M8 21h8"/>
-                            <path d="M12 17v4"/>
-                            <path d="m9 10 2 2 4-4"/>
-                        </svg>
-                    </div>
-
-                    <span class="soporte__tarjeta-numero">
-                        01 / HARDWARE
-                    </span>
-
-                    <h3>
-                        Mantenimiento básico de cómputo
-                    </h3>
-
-                    <p>
-                        Conservamos tus equipos en buenas condiciones
-                        para reducir problemas y mejorar su funcionamiento.
-                    </p>
-
-                    <ul>
-                        <li>Limpieza física preventiva</li>
-                        <li>Revisión de periféricos</li>
-                        <li>Detección de fallas evidentes en hardware</li>
-                        <li>Reemplazo básico de componentes</li>
-                        <li>Instalación de RAM, discos y fuentes de poder</li>
-                    </ul>
-
-                </article>
-
-                <!-- SOFTWARE -->
-                <article class="soporte__tarjeta">
-
-                    <div class="soporte__tarjeta-icono">
-                        <svg
-                            xmlns="http://www.w3.org/2000/svg"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="1.5"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                            aria-hidden="true"
-                        >
-                            <rect x="3" y="3" width="18" height="18" rx="3"/>
-                            <path d="M3 9h18"/>
-                            <path d="M7 6h.01"/>
-                            <path d="M11 6h.01"/>
-                            <path d="m9 14 2 2 4-4"/>
-                        </svg>
-                    </div>
-
-                    <span class="soporte__tarjeta-numero">
-                        02 / SOFTWARE
-                    </span>
-
-                    <h3>
-                        Software y sistemas operativos
-                    </h3>
-
-                    <p>
-                        Configuramos los programas y herramientas
-                        necesarios para que puedas trabajar sin
-                        complicaciones.
-                    </p>
-
-                    <ul>
-                        <li>Instalación y configuración de Windows</li>
-                        <li>Instalación de paquetería de oficina</li>
-                        <li>Configuración de drivers</li>
-                        <li>Instalación y configuración de antivirus</li>
-                        <li>Actualización de programas</li>
-                    </ul>
-
-                </article>
-
-                <!-- SOPORTE REMOTO -->
-                <article class="soporte__tarjeta">
-
-                    <div class="soporte__tarjeta-icono">
-                        <svg
-                            xmlns="http://www.w3.org/2000/svg"
-                            viewBox="0 0 24 24"
-                            fill="none"
-                            stroke="currentColor"
-                            stroke-width="1.5"
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                            aria-hidden="true"
-                        >
-                            <rect x="2" y="3" width="20" height="14" rx="2"/>
-                            <path d="M8 21h8"/>
-                            <path d="M12 17v4"/>
-                            <path d="m10 8-2 2 2 2"/>
-                            <path d="m14 8 2 2-2 2"/>
-                        </svg>
-                    </div>
-
-                    <span class="soporte__tarjeta-numero">
-                        03 / ASISTENCIA
-                    </span>
-
-                    <h3>
-                        Trabajo y soporte remoto
-                    </h3>
-
-                    <p>
-                        Brindamos asistencia a distancia para atender
-                        incidencias de software y configuración sin
-                        necesidad de trasladarnos inicialmente.
-                    </p>
-
-                    <ul>
-                        <li>Asistencia técnica remota</li>
-                        <li>Diagnóstico de problemas de software</li>
-                        <li>Configuración de aplicaciones</li>
-                        <li>Orientación al usuario</li>
-                        <li>Resolución de incidencias básicas</li>
-                    </ul>
-
-                </article>
-
-            </div>
-
-        </section>
-
-        <!-- BENEFICIOS -->
-        <section class="soporte__beneficios">
-
-            <div class="soporte__beneficios-contenido">
-
-                <span class="soporte__etiqueta">
-                    ¿POR QUÉ ELEGIRNOS?
-                </span>
-
-                <h2>
-                    Atención técnica
-                    <span>clara y confiable</span>
-                </h2>
-
-                <p>
-                    Nuestro objetivo es ayudarte a mantener
-                    tus herramientas de trabajo disponibles,
-                    organizadas y listas para continuar con
-                    tus actividades.
-                </p>
-
-            </div>
-
-            <div class="soporte__beneficios-lista">
-
-                <div class="soporte__beneficio">
-                    <span>01</span>
-                    <p>Atención profesional</p>
-                </div>
-
-                <div class="soporte__beneficio">
-                    <span>02</span>
-                    <p>Mantenimiento preventivo</p>
-                </div>
-
-                <div class="soporte__beneficio">
-                    <span>03</span>
-                    <p>Soluciones prácticas</p>
-                </div>
-
-                <div class="soporte__beneficio">
-                    <span>04</span>
-                    <p>Asistencia remota</p>
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- CIERRE / CONTACTO -->
-        <section class="soporte__contacto">
-
-            <div>
-                <span class="soporte__etiqueta">
-                    THE WHITE NIGHT TECH
-                </span>
-
-                <h2>
-                    ¿Necesitas ayuda
-                    <span>con tus equipos?</span>
-                </h2>
-
-                <p>
-                    Estamos listos para ayudarte a encontrar
-                    una solución para tus necesidades técnicas.
-                </p>
-            </div>
-
-            <a href="../index.html#con" class="soporte__boton">
-                Solicitar información
-                <span aria-hidden="true">→</span>
+
+  <!-- =====================================
+       ENCABEZADO
+  ====================================== -->
+
+  <header class="encabezado">
+
+    <nav
+      class="navbar navbar-expand-lg"
+      aria-label="Navegación principal"
+    >
+
+      <div class="container-fluid encabezado__contenedor">
+
+        <a
+          class="encabezado__marca"
+          href="../index.html"
+          aria-label="Ir al inicio"
+        >
+
+          <img
+            class="encabezado__logo"
+            src="../img/L4.png"
+            alt="Logotipo de The White Night Tech"
+          >
+
+          <span class="encabezado__nombre">
+            The White Night Tech
+          </span>
+
+        </a>
+
+        <button
+          class="navbar-toggler encabezado__boton"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarPrincipal"
+          aria-controls="navbarPrincipal"
+          aria-expanded="false"
+          aria-label="Abrir menú de navegación"
+        >
+
+          <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div
+          class="collapse navbar-collapse encabezado__navegacion"
+          id="navbarPrincipal"
+        >
+
+          <ul class="navbar-nav ms-auto encabezado__lista">
+
+            <li class="nav-item">
+
+              <a
+                class="nav-link encabezado__enlace"
+                href="../index.html"
+              >
+                Inicio
+              </a>
+
+            </li>
+
+            <li class="nav-item dropdown">
+
+              <a
+                class="nav-link dropdown-toggle encabezado__enlace encabezado__enlace--activo"
+                href="#"
+                id="menuServicios"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Nuestros servicios
+              </a>
+
+              <ul
+                class="dropdown-menu encabezado__submenu"
+                aria-labelledby="menuServicios"
+              >
+
+                <li>
+                  <a
+                    class="dropdown-item encabezado__submenu-enlace"
+                    href="./Desarrollo.html"
+                  >
+                    Desarrollo web
+                  </a>
+                </li>
+
+                <li>
+                  <a
+                    class="dropdown-item encabezado__submenu-enlace"
+                    href="./Red.html"
+                  >
+                    Cableado de red
+                  </a>
+                </li>
+
+                <li>
+                  <a
+                    class="dropdown-item encabezado__submenu-enlace"
+                    href="./Soporte.html"
+                    aria-current="page"
+                  >
+                    Soporte Técnico N1
+                  </a>
+                </li>
+
+              </ul>
+
+            </li>
+
+            <li class="nav-item">
+
+              <a
+                class="nav-link encabezado__enlace"
+                href="./Nosotros.html"
+              >
+                Nosotros
+              </a>
+
+            </li>
+
+            <li class="nav-item">
+
+              <a
+                class="nav-link encabezado__enlace encabezado__enlace--contacto"
+                href="../index.html#contacto"
+              >
+                Contacto
+              </a>
+
+            </li>
+
+          </ul>
+
+        </div>
+
+      </div>
+
+    </nav>
+
+  </header>
+
+
+  <!-- =====================================
+       CONTENIDO PRINCIPAL
+  ====================================== -->
+
+  <main class="soporte">
+
+
+    <!-- =====================================
+         HERO / PORTADA
+    ====================================== -->
+
+    <section class="soporte__hero">
+
+      <div class="soporte__hero-interior">
+
+        <!-- Texto principal -->
+        <div class="soporte__hero-contenido">
+
+          <span class="soporte__etiqueta">
+            Soluciones tecnológicas
+          </span>
+
+          <h1 class="soporte__hero-titulo">
+            Soporte Técnico
+            <span>N1</span>
+          </h1>
+
+          <p class="soporte__hero-descripcion">
+            Mantén tus equipos funcionando correctamente con
+            asistencia técnica, mantenimiento preventivo y
+            soluciones confiables para los problemas cotidianos
+            de tu infraestructura informática.
+          </p>
+
+          <p class="soporte__hero-extra">
+            También desarrollamos y administramos soluciones
+            relacionadas con bases de datos para ayudarte a
+            organizar y proteger tu información.
+          </p>
+
+          <div class="soporte__hero-acciones">
+
+            <a
+              class="soporte__boton soporte__boton--principal"
+              href="#servicios"
+            >
+
+              Conoce nuestros servicios
+
+              <span aria-hidden="true">⟶</span>
+
             </a>
 
-        </section>
+            <a
+              class="soporte__boton soporte__boton--secundario"
+              href="../index.html#contacto"
+            >
+              Solicitar asistencia
+            </a>
 
-    </main>
+          </div>
 
-    <!-- FOOTER COMPARTIDO -->
-    <footer>
-        <div>
-            <h2>The White Night Tech</h2>
-            <h2>Autor: Andres Garcia</h2>
-
-            <div>
-                <a
-                    href="https://github.com/AndresMGC28"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="GitHub de The White Night Tech"
-                >
-                    <img src="../img/g.png" alt="GitHub">
-                </a>
-
-                <a
-                    href="https://api.whatsapp.com/send?phone=525542275376"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Contactar por WhatsApp"
-                >
-                    <img
-                        src="../img/wh1.png"
-                        alt="WhatsApp"
-                        class="whatsapp"
-                    >
-                </a>
-            </div>
         </div>
-    </footer>
 
-    <!-- Bootstrap JavaScript -->
-    <script
-        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq"
-        crossorigin="anonymous"
-    ></script>
+
+        <!-- Imagen principal W1.png -->
+        <div class="soporte__hero-visual">
+
+          <div
+            class="soporte__visual-circulo soporte__visual-circulo--uno"
+            aria-hidden="true"
+          ></div>
+
+          <div
+            class="soporte__visual-circulo soporte__visual-circulo--dos"
+            aria-hidden="true"
+          ></div>
+
+          <div class="soporte__visual-marco">
+
+            <img
+              class="soporte__hero-imagen"
+              src="../img/W1.png"
+              alt="Ilustración tecnológica de soporte técnico"
+            >
+
+          </div>
+
+          <div class="soporte__visual-insignia">
+
+            <span class="soporte__insignia-punto"></span>
+
+            <span>
+              Asistencia tecnológica
+            </span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="soporte__hero-indicador">
+
+        <span></span>
+
+        <span>
+          Soporte y soluciones informáticas
+        </span>
+
+      </div>
+
+    </section>
+
+
+    <!-- =====================================
+         INTRODUCCIÓN
+    ====================================== -->
+
+    <section class="soporte__introduccion">
+
+      <div class="soporte__introduccion-contenedor">
+
+        <div class="soporte__introduccion-titulo">
+
+          <span class="soporte__subtitulo">
+            Nuestro enfoque
+          </span>
+
+          <h2>
+            La tecnología debe trabajar para ti,
+            no convertirse en un problema.
+          </h2>
+
+        </div>
+
+        <div class="soporte__introduccion-texto">
+
+          <p>
+            En The White Night Tech ofrecemos soporte técnico de
+            primer nivel para ayudar a mantener los equipos,
+            programas y sistemas informáticos en condiciones
+            adecuadas de funcionamiento.
+          </p>
+
+          <p>
+            Nuestro servicio contempla desde el mantenimiento
+            preventivo de computadoras y la configuración de
+            sistemas operativos hasta la asistencia remota y
+            el trabajo con bases de datos.
+          </p>
+
+          <p>
+            Buscamos identificar las causas de los problemas,
+            proporcionar soluciones iniciales y facilitar el
+            funcionamiento de los recursos tecnológicos.
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="soporte__introduccion-datos">
+
+        <article class="soporte__dato">
+
+          <span class="soporte__dato-numero">
+            01
+          </span>
+
+          <span class="soporte__dato-texto">
+            Diagnóstico inicial
+          </span>
+
+        </article>
+
+        <article class="soporte__dato">
+
+          <span class="soporte__dato-numero">
+            02
+          </span>
+
+          <span class="soporte__dato-texto">
+            Mantenimiento y configuración
+          </span>
+
+        </article>
+
+        <article class="soporte__dato">
+
+          <span class="soporte__dato-numero">
+            03
+          </span>
+
+          <span class="soporte__dato-texto">
+            Soluciones de información
+          </span>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- =====================================
+         ÁREAS DE SERVICIO
+    ====================================== -->
+
+    <section
+      class="soporte__servicios"
+      id="servicios"
+    >
+
+      <div class="soporte__seccion-encabezado">
+
+        <span class="soporte__subtitulo">
+          Áreas de atención
+        </span>
+
+        <h2>
+          ¿En qué podemos ayudarte?
+        </h2>
+
+        <p>
+          Contamos con diferentes áreas de atención para resolver
+          necesidades de mantenimiento, configuración y administración
+          de recursos informáticos.
+        </p>
+
+      </div>
+
+
+      <div class="soporte__tarjetas">
+
+
+        <!-- SERVICIO 1 -->
+        <article class="soporte__tarjeta">
+
+          <div class="soporte__tarjeta-superior">
+
+            <span class="soporte__tarjeta-numero">
+              01
+            </span>
+
+            <div class="soporte__tarjeta-icono">
+
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+
+                <rect x="3" y="4" width="18" height="13" rx="2"/>
+
+                <path d="M8 21h8"/>
+
+                <path d="M12 17v4"/>
+
+                <path d="m9 10 2 2 4-4"/>
+
+              </svg>
+
+            </div>
+
+          </div>
+
+          <h3>
+            Mantenimiento básico de cómputo
+          </h3>
+
+          <p>
+            Realizamos actividades preventivas y revisiones
+            generales para conservar los equipos en condiciones
+            adecuadas de funcionamiento.
+          </p>
+
+          <ul>
+
+            <li>
+              Limpieza física preventiva.
+            </li>
+
+            <li>
+              Revisión de teclado, mouse, monitor y periféricos.
+            </li>
+
+            <li>
+              Detección de fallas evidentes en hardware.
+            </li>
+
+            <li>
+              Reemplazo básico de memoria RAM, discos y fuentes
+              de alimentación compatibles.
+            </li>
+
+          </ul>
+
+          <span class="soporte__tarjeta-etiqueta">
+            Hardware y mantenimiento
+          </span>
+
+        </article>
+
+
+        <!-- SERVICIO 2 -->
+        <article class="soporte__tarjeta">
+
+          <div class="soporte__tarjeta-superior">
+
+            <span class="soporte__tarjeta-numero">
+              02
+            </span>
+
+            <div class="soporte__tarjeta-icono">
+
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+
+                <rect x="3" y="3" width="18" height="18" rx="3"/>
+
+                <path d="M8 8h8"/>
+
+                <path d="M8 12h8"/>
+
+                <path d="M8 16h5"/>
+
+              </svg>
+
+            </div>
+
+          </div>
+
+          <h3>
+            Software y sistemas operativos
+          </h3>
+
+          <p>
+            Configuramos programas y sistemas para mejorar la
+            estabilidad, seguridad y funcionamiento de los equipos.
+          </p>
+
+          <ul>
+
+            <li>
+              Instalación y configuración de Windows.
+            </li>
+
+            <li>
+              Instalación de paquetería de oficina.
+            </li>
+
+            <li>
+              Configuración e instalación de drivers.
+            </li>
+
+            <li>
+              Instalación de antivirus y actualizaciones.
+            </li>
+
+            <li>
+              Configuración de programas y herramientas.
+            </li>
+
+          </ul>
+
+          <span class="soporte__tarjeta-etiqueta">
+            Software y configuración
+          </span>
+
+        </article>
+
+
+        <!-- SERVICIO 3 -->
+        <article class="soporte__tarjeta">
+
+          <div class="soporte__tarjeta-superior">
+
+            <span class="soporte__tarjeta-numero">
+              03
+            </span>
+
+            <div class="soporte__tarjeta-icono">
+
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+
+                <rect x="3" y="4" width="18" height="13" rx="2"/>
+
+                <path d="M8 21h8"/>
+
+                <path d="M12 17v4"/>
+
+                <path d="m9 10 2 2 4-4"/>
+
+              </svg>
+
+            </div>
+
+          </div>
+
+          <h3>
+            Asistencia y trabajo remoto
+          </h3>
+
+          <p>
+            Brindamos apoyo a distancia para atender incidencias
+            comunes, revisar configuraciones y orientar a los
+            usuarios en el uso de sus herramientas.
+          </p>
+
+          <ul>
+
+            <li>
+              Diagnóstico inicial de problemas.
+            </li>
+
+            <li>
+              Asistencia para configuración de programas.
+            </li>
+
+            <li>
+              Orientación sobre errores del sistema.
+            </li>
+
+            <li>
+              Apoyo remoto con autorización del usuario.
+            </li>
+
+          </ul>
+
+          <span class="soporte__tarjeta-etiqueta">
+            Atención a distancia
+          </span>
+
+        </article>
+
+
+        <!-- SERVICIO 4: BASES DE DATOS -->
+        <article class="soporte__tarjeta soporte__tarjeta--destacada">
+
+          <div class="soporte__tarjeta-superior">
+
+            <span class="soporte__tarjeta-numero">
+              04
+            </span>
+
+            <div class="soporte__tarjeta-icono">
+
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+
+                <ellipse cx="12" cy="5" rx="8" ry="3"/>
+
+                <path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/>
+
+                <path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/>
+
+                <path d="M4 18c0 1.66 3.58 3 8 3s8-1.34 8-3"/>
+
+              </svg>
+
+            </div>
+
+          </div>
+
+          <h3>
+            Bases de datos
+          </h3>
+
+          <p>
+            Trabajamos con bases de datos para organizar,
+            almacenar, consultar y administrar información
+            de manera estructurada.
+          </p>
+
+          <ul>
+
+            <li>
+              Diseño y creación de bases de datos.
+            </li>
+
+            <li>
+              Organización de tablas y relaciones.
+            </li>
+
+            <li>
+              Elaboración y optimización básica de consultas SQL.
+            </li>
+
+            <li>
+              Mantenimiento y revisión de información.
+            </li>
+
+            <li>
+              Apoyo en respaldos y recuperación de datos.
+            </li>
+
+            <li>
+              Configuración de conexiones con aplicaciones.
+            </li>
+
+          </ul>
+
+          <span class="soporte__tarjeta-etiqueta">
+            Administración de información
+          </span>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- =====================================
+         METODOLOGÍA DE ATENCIÓN
+    ====================================== -->
+
+    <section class="soporte__proceso">
+
+      <div class="soporte__seccion-encabezado">
+
+        <span class="soporte__subtitulo">
+          Nuestra forma de trabajar
+        </span>
+
+        <h2>
+          Un proceso claro para cada necesidad
+        </h2>
+
+        <p>
+          Atendemos cada solicitud mediante un proceso organizado
+          que permite identificar el problema y determinar
+          las acciones necesarias.
+        </p>
+
+      </div>
+
+
+      <div class="soporte__proceso-lista">
+
+
+        <article class="soporte__paso">
+
+          <span class="soporte__paso-numero">
+            01
+          </span>
+
+          <div class="soporte__paso-contenido">
+
+            <h3>
+              Identificación
+            </h3>
+
+            <p>
+              Conocemos el problema, recopilamos información
+              y revisamos los síntomas que presenta el equipo,
+              programa o sistema.
+            </p>
+
+          </div>
+
+        </article>
+
+
+        <article class="soporte__paso">
+
+          <span class="soporte__paso-numero">
+            02
+          </span>
+
+          <div class="soporte__paso-contenido">
+
+            <h3>
+              Diagnóstico
+            </h3>
+
+            <p>
+              Analizamos las posibles causas y determinamos
+              qué tipo de mantenimiento, configuración
+              o intervención se necesita.
+            </p>
+
+          </div>
+
+        </article>
+
+
+        <article class="soporte__paso">
+
+          <span class="soporte__paso-numero">
+            03
+          </span>
+
+          <div class="soporte__paso-contenido">
+
+            <h3>
+              Solución y seguimiento
+            </h3>
+
+            <p>
+              Aplicamos la solución correspondiente, verificamos
+              su funcionamiento y proporcionamos recomendaciones
+              para prevenir problemas similares.
+            </p>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- =====================================
+         SECCIÓN ESPECIAL DE BASES DE DATOS
+    ====================================== -->
+
+    <section class="soporte__bases">
+
+      <div class="soporte__bases-contenido">
+
+        <span class="soporte__subtitulo">
+          Gestión de información
+        </span>
+
+        <h2>
+          Tus datos también necesitan
+          una infraestructura confiable.
+        </h2>
+
+        <p>
+          Además del soporte técnico a equipos y programas,
+          trabajamos con bases de datos para ayudar a empresas
+          y proyectos a estructurar, administrar y consultar
+          su información.
+        </p>
+
+        <p>
+          Podemos participar en la creación de estructuras
+          relacionales, organización de registros, consultas,
+          mantenimiento y conexión de bases de datos con
+          aplicaciones.
+        </p>
+
+        <a
+          class="soporte__boton soporte__boton--principal"
+          href="../index.html#contacto"
+        >
+
+          Consultar sobre bases de datos
+
+          <span aria-hidden="true">⟶</span>
+
+        </a>
+
+      </div>
+
+
+      <div class="soporte__bases-visual">
+
+        <div class="soporte__bases-circulo">
+
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+
+            <ellipse cx="12" cy="5" rx="8" ry="3"/>
+
+            <path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/>
+
+            <path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/>
+
+            <path d="M4 18c0 1.66 3.58 3 8 3s8-1.34 8-3"/>
+
+          </svg>
+
+        </div>
+
+        <span class="soporte__bases-etiqueta">
+          DATABASE SYSTEMS
+        </span>
+
+        <span class="soporte__bases-linea"></span>
+
+        <span class="soporte__bases-texto">
+          Organización · Consultas · Mantenimiento
+        </span>
+
+      </div>
+
+    </section>
+
+
+  </main>
+
+
+  <!-- =====================================
+       PIE DE PÁGINA
+  ====================================== -->
+
+  <footer class="pie-pagina">
+
+    <div class="pie-pagina__contenedor">
+
+      <!-- Marca -->
+      <div class="pie-pagina__marca">
+
+        <a
+          class="pie-pagina__logo-enlace"
+          href="../index.html"
+          aria-label="Ir al inicio de The White Night Tech"
+        >
+
+          <img
+            class="pie-pagina__logo"
+            src="../img/L4.png"
+            alt="Logotipo de The White Night Tech"
+          >
+
+        </a>
+
+        <div class="pie-pagina__marca-texto">
+
+          <h2>
+            The White Night Tech
+          </h2>
+
+          <p>
+            Soluciones digitales, redes y soporte técnico
+            adaptados a las necesidades de cada proyecto.
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <!-- Enlaces -->
+      <div class="pie-pagina__seccion">
+
+        <h3>
+          Enlaces
+        </h3>
+
+        <nav aria-label="Navegación del pie de página">
+
+          <ul class="pie-pagina__lista">
+
+            <li>
+              <a href="../index.html">
+                Inicio
+              </a>
+            </li>
+
+            <li>
+              <a href="../index.html#servicios">
+                Servicios
+              </a>
+            </li>
+
+            <li>
+              <a href="./Nosotros.html">
+                Nosotros
+              </a>
+            </li>
+
+            <li>
+              <a href="../index.html#contacto">
+                Contacto
+              </a>
+            </li>
+
+          </ul>
+
+        </nav>
+
+      </div>
+
+
+      <!-- Servicios -->
+      <div class="pie-pagina__seccion">
+
+        <h3>
+          Servicios
+        </h3>
+
+        <ul class="pie-pagina__lista">
+
+          <li>
+            <a href="./Desarrollo.html">
+              Desarrollo web
+            </a>
+          </li>
+
+          <li>
+            <a href="./Red.html">
+              Cableado de red
+            </a>
+          </li>
+
+          <li>
+            <a href="./Soporte.html">
+              Soporte Técnico N1
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+
+      <!-- Redes sociales -->
+      <div class="pie-pagina__seccion pie-pagina__redes">
+
+        <h3>
+          Síguenos
+        </h3>
+
+        <p>
+          Conoce nuestros proyectos y comunícate con nosotros.
+        </p>
+
+        <div class="pie-pagina__sociales">
+
+          <a
+            class="pie-pagina__social"
+            href="https://github.com/AndresMGC28"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Visitar perfil de GitHub"
+          >
+
+            <img src="../img/g.png" alt="">
+
+            <span>GitHub</span>
+
+          </a>
+
+          <a
+            class="pie-pagina__social"
+            href="https://api.whatsapp.com/send?phone=525542275376"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Contactar por WhatsApp"
+          >
+
+            <img src="../img/wh1.png" alt="">
+
+            <span>WhatsApp</span>
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- Inferior -->
+    <div class="pie-pagina__inferior">
+
+      <p>
+        © 2026 The White Night Tech. Todos los derechos reservados.
+      </p>
+
+      <p>
+        Diseñado por Andrés García
+      </p>
+
+    </div>
+
+  </footer>
+
+
+  <!-- =====================================
+       WHATSAPP FLOTANTE
+  ====================================== -->
+
+  <a
+    class="whatsapp-flotante"
+    href="https://api.whatsapp.com/send?phone=525542275376"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contactar por WhatsApp"
+  >
+
+    <img
+      src="../img/wh1.png"
+      alt=""
+    >
+
+    <span class="whatsapp-flotante__texto">
+      WhatsApp
+    </span>
+
+  </a>
+
+
+  <!-- Bootstrap JS -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq"
+    crossorigin="anonymous"
+  ></script>
 
 </body>
+
 </html>
