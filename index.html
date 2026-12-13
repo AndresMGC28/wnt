@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 
@@ -11,15 +10,93 @@
     content="width=device-width, initial-scale=1.0"
   >
 
+  <!-- =====================================
+       SEO BÁSICO
+  ====================================== -->
+
+  <title>The White Night Tech | Desarrollo web, cableado de red y soporte técnico</title>
+
   <meta
     name="description"
-    content="The White Night Tech ofrece soluciones de desarrollo web, cableado de red y soporte técnico N1, incluyendo mantenimiento de equipos, software, sistemas operativos y asistencia remota."
+    content="The White Night Tech ofrece desarrollo web, cableado de red y soporte técnico N1: mantenimiento de equipos, instalación de software, asistencia remota y bases de datos."
+  >
+
+  <meta
+    name="author"
+    content="Andrés García"
+  >
+
+  <meta
+    name="robots"
+    content="index, follow, max-image-preview:large"
   >
 
   <meta
     name="theme-color"
     content="#0a0a0a"
   >
+
+  <!-- IMPORTANTE: cambia tudominio.com por la dirección real de tu sitio -->
+  <link
+    rel="canonical"
+    href="https://www.tudominio.com/"
+  >
+
+
+  <!-- =====================================
+       AL COMPARTIR EL ENLACE (WhatsApp,
+       Facebook, LinkedIn, Telegram, etc.)
+  ====================================== -->
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="The White Night Tech">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:url" content="https://www.tudominio.com/">
+  <meta property="og:title" content="The White Night Tech | Desarrollo web, redes y soporte técnico">
+  <meta
+    property="og:description"
+    content="Soluciones tecnológicas a tu medida: páginas web modernas, cableado de red y soporte técnico N1."
+  >
+
+  <!-- Logo que se muestra al compartir (debe ser una URL completa) -->
+  <meta property="og:image" content="https://www.tudominio.com/img/L4.png">
+  <meta property="og:image:alt" content="Logotipo de The White Night Tech">
+
+
+  <!-- Twitter / X (formato cuadrado, ideal para un logo) -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="The White Night Tech | Desarrollo web, redes y soporte técnico">
+  <meta
+    name="twitter:description"
+    content="Soluciones tecnológicas a tu medida: páginas web modernas, cableado de red y soporte técnico N1."
+  >
+  <meta name="twitter:image" content="https://www.tudominio.com/img/L4.png">
+  <meta name="twitter:image:alt" content="Logotipo de The White Night Tech">
+
+
+  <!-- Datos estructurados para Google -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "The White Night Tech",
+    "url": "https://www.tudominio.com/",
+    "logo": "https://www.tudominio.com/img/L4.png",
+    "image": "https://www.tudominio.com/img/L4.png",
+    "description": "Desarrollo web, cableado de red y soporte técnico N1.",
+    "telephone": "+525542275376",
+    "areaServed": "MX",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Ciudad de México",
+      "addressCountry": "MX"
+    },
+    "sameAs": [
+      "https://github.com/AndresMGC28"
+    ]
+  }
+  </script>
+
 
   <!-- Logo que aparece en la pestaña del navegador -->
   <link
@@ -44,8 +121,6 @@
 
   <!-- Hoja de estilos principal -->
   <link rel="stylesheet" href="./css/styles.css">
-
-  <title>The White Night Tech</title>
 
 </head>
 
@@ -230,7 +305,8 @@
         </span>
 
         <h1 class="hero__titulo">
-          Conectividad, diseño y soporte en una sola solución
+          Conectividad, diseño y soporte en
+          <span class="hero__resaltado">una sola solución</span>
         </h1>
 
         <p class="hero__descripcion">
@@ -281,11 +357,27 @@
 
       </div>
 
+      <!-- Decoración animada -->
       <div class="hero__decoracion" aria-hidden="true">
 
-        <span class="hero__circulo hero__circulo--uno"></span>
+        <span class="hero__cuadricula"></span>
 
-        <span class="hero__circulo hero__circulo--dos"></span>
+        <!-- Estrellas que titilan -->
+        <span class="hero__estrella hero__estrella--1"></span>
+        <span class="hero__estrella hero__estrella--2"></span>
+        <span class="hero__estrella hero__estrella--3"></span>
+        <span class="hero__estrella hero__estrella--4"></span>
+        <span class="hero__estrella hero__estrella--5"></span>
+        <span class="hero__estrella hero__estrella--6"></span>
+        <span class="hero__estrella hero__estrella--7"></span>
+        <span class="hero__estrella hero__estrella--8"></span>
+        <span class="hero__estrella hero__estrella--9"></span>
+        <span class="hero__estrella hero__estrella--10"></span>
+        <span class="hero__estrella hero__estrella--11"></span>
+
+        <!-- Estrellas fugaces -->
+        <span class="hero__fugaz hero__fugaz--1"></span>
+        <span class="hero__fugaz hero__fugaz--2"></span>
 
       </div>
 
@@ -464,27 +556,10 @@
 
           <div class="servicio-card__icono">
 
-            <!-- Icono de soporte técnico -->
-           <img
+            <img
               src="./img/relacional.png"
-              alt="Icono de Soporte tecnico"
+              alt="Icono de soporte técnico"
             >
-
-              <path
-                d="M8 1a7 7 0 0 0-7 7v3a2 2 0
-                0 0 2 2h1a1 1 0 0 0 1-1V9a1 1
-                0 0 0-1-1H2a6 6 0 0 1 12 0h-2a1
-                1 0 0 0-1 1v3a1 1 0 0 0 1
-                1h1a2 2 0 0 0 2-2V8a7 7 0
-                0 0-7-7"
-              />
-
-              <path
-                d="M8 14a1 1 0 0 1-1-1h2a1 1
-                0 0 1-1 1"
-              />
-
-            </svg>
 
           </div>
 
@@ -802,7 +877,7 @@
                 </small>
 
                 <strong>
-                  andres@example.com
+                  andymgc28@gmail.com
                 </strong>
 
               </span>
